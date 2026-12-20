@@ -1,8 +1,8 @@
 # 2027 电子硬件实习岗位清单（每日更新）
 
-最近 30 天企业官网新发布的电子硬件方向的实习岗位，共 59 个，每天自动更新。
+最近 30 天企业官网新发布的电子硬件方向的实习岗位，共 58 个，每天自动更新。
 
-最近更新：2026-12-19（北京时间）
+最近更新：2026-12-20（北京时间）
 
 > 一份简历批量投递这些岗位：[锦鲤求职 AI 自动网申](https://jinliqiuzhi.com/auto-apply.html?utm_source=github&utm_medium=readme_cta&utm_campaign=2027_hardware_internship)，AI 帮你在企业官网填表，登录、验证码和最终提交由你本人确认。
 
@@ -50,7 +50,7 @@
 
 ## 目录
 
-- [嵌入式软件工程师](#嵌入式软件工程师)（23）
+- [嵌入式软件工程师](#嵌入式软件工程师)（22）
 - [硬件工程师](#硬件工程师)（11）
 - [系统集成](#系统集成)（5）
 - [驱动开发工程师](#驱动开发工程师)（4）
@@ -86,7 +86,6 @@
 | 哈啰出行 | 平台研发实习生（底软与硬件）-【自动驾驶】(J21889) | 上海 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1166211.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hardware_internship&utm_content=%E5%B5%8C%E5%85%A5%E5%BC%8F%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 玻色量子 | 嵌入式软件实习生 | — | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1166098.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hardware_internship&utm_content=%E5%B5%8C%E5%85%A5%E5%BC%8F%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 安克创新 | 传感器软件实习生 | 深圳、北京 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1165460.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hardware_internship&utm_content=%E5%B5%8C%E5%85%A5%E5%BC%8F%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B%E5%B8%88) |
-| 仁洁智能科技 | 实习生 28届 | 合肥 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1161340.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hardware_internship&utm_content=%E5%B5%8C%E5%85%A5%E5%BC%8F%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 
 ## 硬件工程师
 
