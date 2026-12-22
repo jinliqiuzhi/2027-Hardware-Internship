@@ -1,7 +1,234 @@
 {
-  "updated": "2026-12-21",
-  "from": "2026-11-22",
+  "updated": "2026-12-22",
+  "from": "2026-11-23",
   "jobs": [
+    {
+      "id": 1217851,
+      "title": "EMC实习生",
+      "company": "兆易创新",
+      "brand": "兆易创新",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/42d8vYIsFLC1MQAUH2fAtNX.png",
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/social-recruitment/gigadevice/100227#/job/63e167a3-c1bb-4d85-873b-a6d4a4898817",
+      "status": "open",
+      "cities": [
+        "合肥"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "安徽",
+          "city": "合肥"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "电子/硬件开发",
+      "category_l3": "硬件工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [
+        "电子信息类",
+        "通信工程"
+      ],
+      "graduation_requirement": "在校大四或研二研三",
+      "major_requirement": "电磁场与电磁波，微电子学，集成电路，通信等电子类专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "射频信号源",
+        "VNA",
+        "频谱仪",
+        "功率放大器",
+        "示波器",
+        "电路原理图和PCB设计",
+        "AD等EDA工具"
+      ],
+      "posted_at": "2026-12-21T09:33:32",
+      "first_seen_at": "2026-12-21T19:27:18.865698",
+      "last_seen_at": "2026-12-21T19:28:19.240729"
+    },
+    {
+      "id": 1217366,
+      "title": "电机软件开发工程师-BCSC",
+      "company": "博世集团",
+      "brand": "博世",
+      "company_logo_url": "https://apply-bucket-prod.jinliqiuzhi.com/company-logos/702f2bcd46aa08e819a9ef6dd7e6ba503ede01a0c27e702acb9314f1858e832a.png",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/bosch/168626#/job/f7c74b62-9947-458e-818d-d61adb23d316",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "电子/硬件开发",
+      "category_l3": "嵌入式软件工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "电气工程及其自动化",
+        "自动化"
+      ],
+      "graduation_requirement": "电力电子/自动化相关专业在读本科或硕士学生。",
+      "major_requirement": "电力电子/自动化相关专业在读本科或硕士学生。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "DC/AC逆变器、DC/DC变换器或充电器等相关知识",
+        "C语言/C++语言/汇编语言等软件语言编程基础",
+        "基于模型设计开发流程",
+        "软件测试方法",
+        "TI(C2000系列)或Infineon微控制器应用",
+        "基于模型开发方法",
+        "功率电子调制算法，如MTPA、SVPWM、PID等",
+        "英语沟通能力"
+      ],
+      "posted_at": "2026-12-21T05:09:45",
+      "first_seen_at": "2026-12-21T19:07:29.850981",
+      "last_seen_at": "2026-12-21T19:08:44.688491"
+    },
+    {
+      "id": 1217991,
+      "title": "Power Software Development Intern",
+      "company": "Infineon",
+      "brand": "Infineon",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1EDzkc3sDZNC3Cwr4A3H0Ezk.png",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://jobs.infineon.com/careers/job/563808972562682",
+      "status": "open",
+      "cities": [
+        "深圳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "电子/硬件开发",
+      "category_l3": "嵌入式软件工程师",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [
+        "工学"
+      ],
+      "graduation_requirement": "Currently pursuing a degree in Electrical Engineering, Power Electronics, Automation, Control Engineering, Electronic Engineering, or a related discipline.",
+      "major_requirement": "Currently pursuing a degree in Electrical Engineering, Power Electronics, Automation, Control Engineering, Electronic Engineering, or a related discipline.",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "C programming",
+        "common AC/DC and DC/DC converter topologies, such as power-factor-correction (PFC) converters and inverter-based systems, as well as buck, boost, buck-boost, DAB, and resonant LLC converters",
+        "automatic control principles including feedback systems, transfer functions, stability, and PI/PID control",
+        "PLECS",
+        "MATLAB/Simulink",
+        "common laboratory equipment such as oscilloscopes, multimeters, power supplies, and electronic loads",
+        "basic schematics, block diagrams, datasheets, and hardware specifications",
+        "English communication skills",
+        "English technical documentation"
+      ],
+      "posted_at": "2026-12-20T21:19:47",
+      "first_seen_at": "2026-12-21T19:39:57.411406",
+      "last_seen_at": "2026-12-21T19:43:58.236840"
+    },
+    {
+      "id": 1218000,
+      "title": "IT产品-嵌入式软件-实习-杭州",
+      "company": "海康威视",
+      "brand": "海康威视",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://talent.hikvision.com/society/position?postId=17A98EA55341BA2F880A566F128ABD63",
+      "status": "open",
+      "cities": [
+        "杭州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "杭州"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "电子/硬件开发",
+      "category_l3": "嵌入式软件工程师",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-20T16:00:00",
+      "first_seen_at": "2026-12-21T19:19:11.586125",
+      "last_seen_at": "2026-12-21T19:44:59.177646"
+    },
     {
       "id": 1216566,
       "title": "车载以太网嵌入式软件开发实习生_XC",
@@ -72,7 +299,7 @@
       ],
       "posted_at": "2026-12-18T12:50:20",
       "first_seen_at": "2026-12-18T21:22:01.017928",
-      "last_seen_at": "2026-12-21T00:17:02.147250"
+      "last_seen_at": "2026-12-21T21:26:51.665763"
     },
     {
       "id": 1216565,
@@ -141,7 +368,7 @@
       ],
       "posted_at": "2026-12-18T12:50:20",
       "first_seen_at": "2026-12-18T21:22:01.017928",
-      "last_seen_at": "2026-12-21T00:17:02.147250"
+      "last_seen_at": "2026-12-21T21:26:51.665763"
     },
     {
       "id": 1216564,
@@ -201,7 +428,7 @@
       ],
       "posted_at": "2026-12-18T12:50:20",
       "first_seen_at": "2026-12-18T21:22:01.017928",
-      "last_seen_at": "2026-12-21T00:17:02.147250"
+      "last_seen_at": "2026-12-21T21:26:51.665763"
     },
     {
       "id": 1216562,
@@ -262,78 +489,7 @@
       ],
       "posted_at": "2026-12-18T12:50:20",
       "first_seen_at": "2026-12-18T21:22:01.017928",
-      "last_seen_at": "2026-12-21T00:17:02.147250"
-    },
-    {
-      "id": 1216557,
-      "title": "智能座舱嵌入式软件开发实习生_XC",
-      "company": "博世集团",
-      "brand": "博世",
-      "company_logo_url": "https://apply-bucket-prod.jinliqiuzhi.com/company-logos/702f2bcd46aa08e819a9ef6dd7e6ba503ede01a0c27e702acb9314f1858e832a.png",
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://app.mokahr.com/campus-recruitment/bosch/75909#/job/a69dbb7e-e7a8-4729-98b9-486018db4259",
-      "status": "open",
-      "cities": [
-        "苏州",
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "江苏",
-          "city": "苏州"
-        },
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "技术",
-      "subcategory": "电子/硬件开发",
-      "category_l3": "嵌入式软件工程师",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [
-        "声学",
-        "电子信息类",
-        "通信工程",
-        "自动化",
-        "计算机类",
-        "软件工程"
-      ],
-      "graduation_requirement": "计算机、软件工程、电子信息、通信、自动化、声学等相关专业，本科或硕士在读",
-      "major_requirement": "计算机、软件工程、电子信息、通信、自动化、声学等相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "C、C++ 或 Python 中的至少一门语言",
-        "Linux 开发环境",
-        "Git 版本管理",
-        "软件工程化能力",
-        "小型模块或工具的开发、调试和测试",
-        "处理常见异常",
-        "记录关键日志",
-        "提供必要的测试用例和使用说明"
-      ],
-      "posted_at": "2026-12-18T12:50:20",
-      "first_seen_at": "2026-12-18T21:22:01.017928",
-      "last_seen_at": "2026-12-21T00:17:02.147250"
+      "last_seen_at": "2026-12-21T21:26:51.665763"
     },
     {
       "id": 1216551,
@@ -403,7 +559,7 @@
       ],
       "posted_at": "2026-12-18T12:50:20",
       "first_seen_at": "2026-12-18T21:22:01.017928",
-      "last_seen_at": "2026-12-21T00:17:02.147250"
+      "last_seen_at": "2026-12-21T21:26:51.665763"
     },
     {
       "id": 1213539,
@@ -463,7 +619,7 @@
       ],
       "posted_at": "2026-12-17T03:00:59.871000",
       "first_seen_at": "2026-12-17T19:18:58.724229",
-      "last_seen_at": "2026-12-20T19:19:01.630683"
+      "last_seen_at": "2026-12-21T19:21:31.653742"
     },
     {
       "id": 1213913,
@@ -537,7 +693,7 @@
       ],
       "posted_at": "2026-12-17T02:11:05",
       "first_seen_at": "2026-12-17T19:31:17.188970",
-      "last_seen_at": "2026-12-20T21:06:23.451716"
+      "last_seen_at": "2026-12-21T20:50:43.643004"
     },
     {
       "id": 1214600,
@@ -607,7 +763,7 @@
       ],
       "posted_at": "2026-12-16T16:00:00",
       "first_seen_at": "2026-12-17T20:43:15.181864",
-      "last_seen_at": "2026-12-20T21:04:23.440926"
+      "last_seen_at": "2026-12-21T20:54:24.414170"
     },
     {
       "id": 1212111,
@@ -680,7 +836,7 @@
       ],
       "posted_at": "2026-12-16T02:53:07",
       "first_seen_at": "2026-12-16T20:30:23.790194",
-      "last_seen_at": "2026-12-20T22:30:01.080338"
+      "last_seen_at": "2026-12-21T20:47:54.082252"
     },
     {
       "id": 1211044,
@@ -736,7 +892,7 @@
       ],
       "posted_at": "2026-12-15T22:18:54",
       "first_seen_at": "2026-12-16T19:01:02.427812",
-      "last_seen_at": "2026-12-20T19:01:02.066995"
+      "last_seen_at": "2026-12-21T19:01:07.462772"
     },
     {
       "id": 1206281,
@@ -799,7 +955,7 @@
       ],
       "posted_at": "2026-12-13T21:54:42.136000",
       "first_seen_at": "2026-12-14T19:05:34.468209",
-      "last_seen_at": "2026-12-20T19:07:08.659603"
+      "last_seen_at": "2026-12-21T19:07:24.251742"
     },
     {
       "id": 1206079,
@@ -882,7 +1038,7 @@
       ],
       "posted_at": "2026-12-12T06:40:55",
       "first_seen_at": "2026-12-12T21:50:21.273029",
-      "last_seen_at": "2026-12-20T21:56:18.951175"
+      "last_seen_at": "2026-12-21T21:56:23.038933"
     },
     {
       "id": 1205575,
@@ -941,7 +1097,7 @@
       ],
       "posted_at": "2026-12-11T09:40:59",
       "first_seen_at": "2026-12-11T21:58:21.553842",
-      "last_seen_at": "2026-12-21T00:03:38.625888"
+      "last_seen_at": "2026-12-21T21:16:32.602833"
     },
     {
       "id": 1204670,
@@ -1000,7 +1156,7 @@
       ],
       "posted_at": "2026-12-11T02:40:09",
       "first_seen_at": "2026-12-11T20:05:05.300092",
-      "last_seen_at": "2026-12-20T20:34:11.662006"
+      "last_seen_at": "2026-12-21T19:43:05.007050"
     },
     {
       "id": 1215351,
@@ -1059,7 +1215,7 @@
       ],
       "posted_at": "2026-12-10T22:52:37.388000",
       "first_seen_at": "2026-12-18T19:21:04.443503",
-      "last_seen_at": "2026-12-20T19:19:01.630683"
+      "last_seen_at": "2026-12-21T19:21:31.653742"
     },
     {
       "id": 1205080,
@@ -1112,7 +1268,7 @@
       ],
       "posted_at": "2026-12-10T16:00:00",
       "first_seen_at": "2026-12-11T20:52:13.989904",
-      "last_seen_at": "2026-12-20T21:26:24.260536"
+      "last_seen_at": "2026-12-21T19:50:57.854493"
     },
     {
       "id": 1203987,
@@ -1167,7 +1323,7 @@
       ],
       "posted_at": "2026-12-10T16:00:00",
       "first_seen_at": "2026-12-11T19:02:28.911840",
-      "last_seen_at": "2026-12-20T19:36:31.776388"
+      "last_seen_at": "2026-12-21T19:10:49.434460"
     },
     {
       "id": 1205733,
@@ -1232,7 +1388,7 @@
       ],
       "posted_at": "2026-12-10T08:46:36",
       "first_seen_at": "2026-12-12T01:06:58.132269",
-      "last_seen_at": "2026-12-20T21:48:28.341395"
+      "last_seen_at": "2026-12-21T21:53:32.807666"
     },
     {
       "id": 1205732,
@@ -1295,7 +1451,7 @@
       ],
       "posted_at": "2026-12-10T08:46:36",
       "first_seen_at": "2026-12-12T01:06:58.132269",
-      "last_seen_at": "2026-12-20T21:48:28.341395"
+      "last_seen_at": "2026-12-21T21:53:32.807666"
     },
     {
       "id": 1201920,
@@ -1354,7 +1510,7 @@
       ],
       "posted_at": "2026-12-10T01:11:41",
       "first_seen_at": "2026-12-10T19:26:25.518550",
-      "last_seen_at": "2026-12-20T19:19:32.959635"
+      "last_seen_at": "2026-12-21T19:19:40.928312"
     },
     {
       "id": 1201813,
@@ -1413,7 +1569,7 @@
       ],
       "posted_at": "2026-12-10T01:11:41",
       "first_seen_at": "2026-12-10T19:19:56.285829",
-      "last_seen_at": "2026-12-20T19:15:04.337436"
+      "last_seen_at": "2026-12-21T19:15:15.128636"
     },
     {
       "id": 1209337,
@@ -1471,7 +1627,7 @@
       ],
       "posted_at": "2026-12-09T22:02:06.557000",
       "first_seen_at": "2026-12-15T19:25:12.257816",
-      "last_seen_at": "2026-12-20T19:23:28.822119"
+      "last_seen_at": "2026-12-21T19:25:53.788759"
     },
     {
       "id": 1209106,
@@ -1529,7 +1685,7 @@
       ],
       "posted_at": "2026-12-09T22:02:06.557000",
       "first_seen_at": "2026-12-15T19:24:12.027726",
-      "last_seen_at": "2026-12-20T19:22:19.755437"
+      "last_seen_at": "2026-12-21T19:25:02.393385"
     },
     {
       "id": 1202084,
@@ -1579,7 +1735,7 @@
       "skills": [],
       "posted_at": "2026-12-09T20:19:23.950000",
       "first_seen_at": "2026-12-10T19:44:11.234315",
-      "last_seen_at": "2026-12-20T19:28:49.003398"
+      "last_seen_at": "2026-12-21T19:31:31.677810"
     },
     {
       "id": 1199970,
@@ -1641,7 +1797,7 @@
       ],
       "posted_at": "2026-12-09T08:11:37.646000",
       "first_seen_at": "2026-12-09T20:07:50.699089",
-      "last_seen_at": "2026-12-20T19:30:53.709353"
+      "last_seen_at": "2026-12-21T20:01:02.210508"
     },
     {
       "id": 1199236,
@@ -1689,7 +1845,7 @@
       "skills": [],
       "posted_at": "2026-12-09T07:48:23",
       "first_seen_at": "2026-12-09T19:27:22.950929",
-      "last_seen_at": "2026-12-20T20:06:30.010830"
+      "last_seen_at": "2026-12-21T19:28:40.700407"
     },
     {
       "id": 1199238,
@@ -1739,7 +1895,7 @@
       ],
       "posted_at": "2026-12-09T07:40:06",
       "first_seen_at": "2026-12-09T19:27:22.950929",
-      "last_seen_at": "2026-12-20T20:06:30.010830"
+      "last_seen_at": "2026-12-21T19:28:40.700407"
     },
     {
       "id": 1200840,
@@ -1798,7 +1954,7 @@
       ],
       "posted_at": "2026-12-09T03:18:18",
       "first_seen_at": "2026-12-09T21:07:16.011474",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1200841,
@@ -1858,7 +2014,7 @@
       ],
       "posted_at": "2026-12-09T03:12:20",
       "first_seen_at": "2026-12-09T21:07:16.011474",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1201414,
@@ -1921,14 +2077,14 @@
       ],
       "posted_at": "2026-12-09T02:53:12",
       "first_seen_at": "2026-12-09T22:07:03.026392",
-      "last_seen_at": "2026-12-20T21:56:26.098570"
+      "last_seen_at": "2026-12-21T21:56:30.256684"
     },
     {
       "id": 1198888,
       "title": "硬件工程师实习生（存算与AI） - 芯片研发",
       "company": "字节跳动",
       "brand": "字节跳动",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4DiWEy4C2xx52vsNXM2llCPW.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/33YlcY3exEpJ1aK8WQ2pkJdd.png",
       "company_tags": [
         "internet",
         "unicorn"
@@ -2001,7 +2157,7 @@
       ],
       "posted_at": "2026-12-08T22:54:43.649000",
       "first_seen_at": "2026-12-09T19:07:03.471708",
-      "last_seen_at": "2026-12-20T19:14:35.795987"
+      "last_seen_at": "2026-12-21T19:10:16.289244"
     },
     {
       "id": 1197191,
@@ -2069,7 +2225,7 @@
       ],
       "posted_at": "2026-12-07T23:02:30.339000",
       "first_seen_at": "2026-12-08T19:35:26.780578",
-      "last_seen_at": "2026-12-20T19:23:27.398269"
+      "last_seen_at": "2026-12-21T19:25:52.449938"
     },
     {
       "id": 1197119,
@@ -2136,7 +2292,7 @@
       ],
       "posted_at": "2026-12-07T23:02:30.339000",
       "first_seen_at": "2026-12-08T19:34:59.410371",
-      "last_seen_at": "2026-12-20T19:22:50.095306"
+      "last_seen_at": "2026-12-21T19:25:16.471740"
     },
     {
       "id": 1197015,
@@ -2191,7 +2347,7 @@
       ],
       "posted_at": "2026-12-07T18:07:02.830000",
       "first_seen_at": "2026-12-08T19:29:26.899077",
-      "last_seen_at": "2026-12-20T19:19:01.630683"
+      "last_seen_at": "2026-12-21T19:21:31.653742"
     },
     {
       "id": 1197016,
@@ -2251,7 +2407,7 @@
       ],
       "posted_at": "2026-12-07T04:55:22.563000",
       "first_seen_at": "2026-12-08T19:29:26.899077",
-      "last_seen_at": "2026-12-20T19:19:01.630683"
+      "last_seen_at": "2026-12-21T19:21:31.653742"
     },
     {
       "id": 1194782,
@@ -2314,14 +2470,14 @@
       ],
       "posted_at": "2026-12-07T04:25:53.417000",
       "first_seen_at": "2026-12-07T19:29:55.307644",
-      "last_seen_at": "2026-12-20T19:19:47.489180"
+      "last_seen_at": "2026-12-21T19:22:01.853239"
     },
     {
       "id": 1201777,
       "title": "电磁定位系统工程师（实习生）",
       "company": "Sharpa",
       "brand": "Sharpa",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3wCmwK3MRVV42746Os3klKwW.jpg",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/uoGmE1aI1AJCvZv54vro3t.png",
       "company_tags": [
         "unicorn",
         "foreign"
@@ -2378,7 +2534,7 @@
       ],
       "posted_at": "2026-12-06T21:55:54.820000",
       "first_seen_at": "2026-12-10T19:14:19.284240",
-      "last_seen_at": "2026-12-20T19:09:38.305298"
+      "last_seen_at": "2026-12-21T19:11:41.860457"
     },
     {
       "id": 1193553,
@@ -2442,7 +2598,7 @@
       ],
       "posted_at": "2026-12-04T11:36:38",
       "first_seen_at": "2026-12-04T21:52:20.709591",
-      "last_seen_at": "2026-12-20T22:25:12.869017"
+      "last_seen_at": "2026-12-21T22:26:45.866522"
     },
     {
       "id": 1187477,
@@ -2501,7 +2657,7 @@
       ],
       "posted_at": "2026-12-03T01:53:21",
       "first_seen_at": "2026-12-03T17:37:54.246475",
-      "last_seen_at": "2026-12-20T20:42:21.848129"
+      "last_seen_at": "2026-12-21T20:46:22.970927"
     },
     {
       "id": 1186338,
@@ -2564,7 +2720,7 @@
       ],
       "posted_at": "2026-12-02T16:00:00",
       "first_seen_at": "2026-12-03T16:19:55.498229",
-      "last_seen_at": "2026-12-20T19:19:06.283931"
+      "last_seen_at": "2026-12-21T19:19:11.586125"
     },
     {
       "id": 1190961,
@@ -2623,7 +2779,7 @@
       ],
       "posted_at": "2026-12-02T05:38:35",
       "first_seen_at": "2026-12-03T19:08:49.199510",
-      "last_seen_at": "2026-12-20T22:48:21.647568"
+      "last_seen_at": "2026-12-21T20:45:38.068142"
     },
     {
       "id": 1189453,
@@ -2682,7 +2838,7 @@
       ],
       "posted_at": "2026-12-02T02:25:49",
       "first_seen_at": "2026-12-03T18:14:53.667800",
-      "last_seen_at": "2026-12-20T21:38:54.833995"
+      "last_seen_at": "2026-12-21T21:44:26.502675"
     },
     {
       "id": 1189589,
@@ -2743,7 +2899,7 @@
       ],
       "posted_at": "2026-12-02T01:57:03",
       "first_seen_at": "2026-12-03T18:19:40.520755",
-      "last_seen_at": "2026-12-20T21:18:22.246801"
+      "last_seen_at": "2026-12-21T21:23:04.321486"
     },
     {
       "id": 1194746,
@@ -2814,7 +2970,7 @@
       ],
       "posted_at": "2026-12-01T19:36:41.337000",
       "first_seen_at": "2026-12-07T19:29:24.385280",
-      "last_seen_at": "2026-12-20T19:19:01.630683"
+      "last_seen_at": "2026-12-21T19:21:31.653742"
     },
     {
       "id": 1190250,
@@ -2889,7 +3045,7 @@
       ],
       "posted_at": "2026-12-01T08:32:07",
       "first_seen_at": "2026-12-03T18:37:07.263072",
-      "last_seen_at": "2026-12-20T21:38:22.010404"
+      "last_seen_at": "2026-12-21T21:44:23.193111"
     },
     {
       "id": 1183526,
@@ -2946,7 +3102,7 @@
       ],
       "posted_at": "2026-12-01T01:05:50.941129",
       "first_seen_at": "2026-11-30T22:26:30.503765",
-      "last_seen_at": "2026-12-20T21:30:31.866247"
+      "last_seen_at": "2026-12-21T21:36:26.320038"
     },
     {
       "id": 1186120,
@@ -3002,7 +3158,7 @@
       ],
       "posted_at": "2026-11-30T20:53:29.060000",
       "first_seen_at": "2026-12-03T16:35:14.301807",
-      "last_seen_at": "2026-12-20T19:22:58.941877"
+      "last_seen_at": "2026-12-21T19:25:25.089932"
     },
     {
       "id": 1183424,
@@ -3066,7 +3222,7 @@
       ],
       "posted_at": "2026-11-30T18:17:34",
       "first_seen_at": "2026-11-30T22:08:28.098271",
-      "last_seen_at": "2026-12-20T21:38:22.010404"
+      "last_seen_at": "2026-12-21T21:44:23.193111"
     },
     {
       "id": 1183426,
@@ -3130,7 +3286,7 @@
       ],
       "posted_at": "2026-11-30T18:11:59",
       "first_seen_at": "2026-11-30T22:08:28.098271",
-      "last_seen_at": "2026-12-20T21:38:22.010404"
+      "last_seen_at": "2026-12-21T21:44:23.193111"
     },
     {
       "id": 1183425,
@@ -3194,7 +3350,7 @@
       ],
       "posted_at": "2026-11-30T18:11:59",
       "first_seen_at": "2026-11-30T22:08:28.098271",
-      "last_seen_at": "2026-12-20T21:38:22.010404"
+      "last_seen_at": "2026-12-21T21:44:23.193111"
     },
     {
       "id": 1183185,
@@ -3244,7 +3400,7 @@
       ],
       "posted_at": "2026-11-30T17:18:09",
       "first_seen_at": "2026-11-30T21:38:17.965433",
-      "last_seen_at": "2026-12-20T20:51:13.553734"
+      "last_seen_at": "2026-12-21T19:53:02.612564"
     },
     {
       "id": 1183186,
@@ -3302,7 +3458,7 @@
       ],
       "posted_at": "2026-11-30T14:52:37",
       "first_seen_at": "2026-11-30T21:38:17.965433",
-      "last_seen_at": "2026-12-20T20:51:13.553734"
+      "last_seen_at": "2026-12-21T19:53:02.612564"
     },
     {
       "id": 1183194,
@@ -3372,7 +3528,7 @@
       ],
       "posted_at": "2026-11-30T03:01:32.286000",
       "first_seen_at": "2026-11-30T21:38:53.281145",
-      "last_seen_at": "2026-12-20T19:07:08.659603"
+      "last_seen_at": "2026-12-21T19:07:24.251742"
     },
     {
       "id": 1166211,
@@ -3432,7 +3588,7 @@
       ],
       "posted_at": "2026-11-23T14:42:54",
       "first_seen_at": "2026-11-23T22:29:28.098823",
-      "last_seen_at": "2026-12-20T21:22:32.732446"
+      "last_seen_at": "2026-12-21T21:26:32.640953"
     },
     {
       "id": 1166098,
@@ -3486,7 +3642,7 @@
       ],
       "posted_at": "2026-11-23T10:40:27",
       "first_seen_at": "2026-11-23T22:04:22.650647",
-      "last_seen_at": "2026-12-20T19:12:07.649583"
+      "last_seen_at": "2026-12-21T19:05:20.992038"
     },
     {
       "id": 1165459,
@@ -3550,7 +3706,7 @@
       ],
       "posted_at": "2026-11-23T06:52:25.299000",
       "first_seen_at": "2026-11-23T21:13:41.796159",
-      "last_seen_at": "2026-12-20T19:01:52.002730"
+      "last_seen_at": "2026-12-21T19:01:54.352276"
     },
     {
       "id": 1165460,
@@ -3623,7 +3779,7 @@
       ],
       "posted_at": "2026-11-23T06:32:13.028000",
       "first_seen_at": "2026-11-23T21:13:41.796159",
-      "last_seen_at": "2026-12-20T19:01:52.002730"
+      "last_seen_at": "2026-12-21T19:01:54.352276"
     }
   ]
 }

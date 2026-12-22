@@ -1,8 +1,8 @@
 # 2027 电子硬件实习岗位清单（每日更新）· 锦鲤求职
 
-最近 30 天企业官网新发布的电子硬件方向的实习岗位，兼顾 2026 届春招补录与 2027 届实习，共 **58** 个，每天自动更新。
+最近 30 天企业官网新发布的电子硬件方向的实习岗位，兼顾 2026 届春招补录与 2027 届实习，共 **61** 个，每天自动更新。
 
-最近更新：**2026-12-21**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2026-12-22**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<p>本页仅展示最新 <b>58</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/directions/intern/hardware.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_hardware_internship">锦鲤求职 · 电子硬件实习全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
+<p>本页仅展示最新 <b>61</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/directions/intern/hardware.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_hardware_internship">锦鲤求职 · 电子硬件实习全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
 
 <p>
   <a href="https://jinliqiuzhi.com/jobs/directions/intern/hardware.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_hardware_internship">
@@ -30,8 +30,8 @@
 
 ## 目录
 
-- [嵌入式软件工程师](#嵌入式软件工程师)（22）
-- [硬件工程师](#硬件工程师)（11）
+- [嵌入式软件工程师](#嵌入式软件工程师)（24）
+- [硬件工程师](#硬件工程师)（12）
 - [系统集成](#系统集成)（5）
 - [驱动开发工程师](#驱动开发工程师)（4）
 - [射频工程师](#射频工程师)（4）
@@ -44,10 +44,12 @@
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **博世** | **[电机软件开发工程师-BCSC](https://jinliqiuzhi.com/jobs/1217366.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hardware_internship&utm_content=%E5%B5%8C%E5%85%A5%E5%BC%8F%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B%E5%B8%88)** | — | 2026-12-21 | — |
+| **Infineon** | **[Power Software Development Intern](https://jinliqiuzhi.com/jobs/1217991.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hardware_internship&utm_content=%E5%B5%8C%E5%85%A5%E5%BC%8F%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 深圳 | 2026-12-21 | — |
+| **海康威视** | **[IT产品-嵌入式软件-实习-杭州](https://jinliqiuzhi.com/jobs/1218000.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hardware_internship&utm_content=%E5%B5%8C%E5%85%A5%E5%BC%8F%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 杭州 | 2026-12-21 | — |
 | **博世** | **[嵌入式通信软件开发实习生_XC](https://jinliqiuzhi.com/jobs/1216565.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hardware_internship&utm_content=%E5%B5%8C%E5%85%A5%E5%BC%8F%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 苏州 | 2026-12-18 | — |
 | ↳ | **[软件架构与集成实习生_XC](https://jinliqiuzhi.com/jobs/1216564.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hardware_internship&utm_content=%E5%B5%8C%E5%85%A5%E5%BC%8F%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 苏州 | 2026-12-18 | — |
 | ↳ | **[车载诊断软件开发实习生_XC](https://jinliqiuzhi.com/jobs/1216562.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hardware_internship&utm_content=%E5%B5%8C%E5%85%A5%E5%BC%8F%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 苏州 | 2026-12-18 | — |
-| ↳ | **[智能座舱嵌入式软件开发实习生_XC](https://jinliqiuzhi.com/jobs/1216557.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hardware_internship&utm_content=%E5%B5%8C%E5%85%A5%E5%BC%8F%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 苏州、上海 | 2026-12-18 | — |
 | **罗伯特·博世** | **[AUTOSAR嵌入式软件开发实习生_XC](https://jinliqiuzhi.com/jobs/1216551.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hardware_internship&utm_content=%E5%B5%8C%E5%85%A5%E5%BC%8F%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 苏州 | 2026-12-18 | — |
 | **软通动力** | **[【27届】C/C++ 嵌入式开发工程师](https://jinliqiuzhi.com/jobs/1213913.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hardware_internship&utm_content=%E5%B5%8C%E5%85%A5%E5%BC%8F%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 西安 | 2026-12-17 | — |
 | **睿创微纳** | **[嵌入式软件实习生](https://jinliqiuzhi.com/jobs/1206079.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hardware_internship&utm_content=%E5%B5%8C%E5%85%A5%E5%BC%8F%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 苏州 | 2026-12-12 | — |
@@ -71,6 +73,7 @@
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **兆易创新** | **[EMC实习生](https://jinliqiuzhi.com/jobs/1217851.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hardware_internship&utm_content=%E7%A1%AC%E4%BB%B6%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 合肥 | 2026-12-21 | — |
 | **小米** | **[AI硬件工程师](https://jinliqiuzhi.com/jobs/1213539.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hardware_internship&utm_content=%E7%A1%AC%E4%BB%B6%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 北京 | 2026-12-17 | — |
 | **矽力杰** | **[信号链-AE实习生-杭州](https://jinliqiuzhi.com/jobs/1212111.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hardware_internship&utm_content=%E7%A1%AC%E4%BB%B6%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 杭州 | 2026-12-16 | — |
 | **易思维** | **[硬件开发实习生](https://jinliqiuzhi.com/jobs/1204670.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hardware_internship&utm_content=%E7%A1%AC%E4%BB%B6%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 杭州 | 2026-12-11 | — |
