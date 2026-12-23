@@ -1,8 +1,8 @@
 # 2027 电子硬件实习岗位清单（每日更新）· 锦鲤求职
 
-最近 30 天企业官网新发布的电子硬件方向的实习岗位，兼顾 2026 届春招补录与 2027 届实习，共 **61** 个，每天自动更新。
+最近 30 天企业官网新发布的电子硬件方向的实习岗位，兼顾 2026 届春招补录与 2027 届实习，共 **57** 个，每天自动更新。
 
-最近更新：**2026-12-22**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2026-12-23**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<p>本页仅展示最新 <b>61</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/directions/intern/hardware.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_hardware_internship">锦鲤求职 · 电子硬件实习全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
+<p>本页仅展示最新 <b>57</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/directions/intern/hardware.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_hardware_internship">锦鲤求职 · 电子硬件实习全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
 
 <p>
   <a href="https://jinliqiuzhi.com/jobs/directions/intern/hardware.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_hardware_internship">
@@ -30,12 +30,12 @@
 
 ## 目录
 
-- [嵌入式软件工程师](#嵌入式软件工程师)（24）
+- [嵌入式软件工程师](#嵌入式软件工程师)（21）
 - [硬件工程师](#硬件工程师)（12）
 - [系统集成](#系统集成)（5）
 - [驱动开发工程师](#驱动开发工程师)（4）
 - [射频工程师](#射频工程师)（4）
-- [光学工程师](#光学工程师)（3）
+- [光学工程师](#光学工程师)（2）
 - [电源工程师](#电源工程师)（2）
 - [PCB工程师](#pcb工程师)（1）
 - [其他](#其他)（6）
@@ -65,9 +65,6 @@
 | **零跑汽车** | **[卓越实习-转向电控算法工程师(J18569)](https://jinliqiuzhi.com/jobs/1190250.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hardware_internship&utm_content=%E5%B5%8C%E5%85%A5%E5%BC%8F%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 杭州 | 2026-12-01 | — |
 | ↳ | **[卓越实习生-电控算法工程师(J18564)](https://jinliqiuzhi.com/jobs/1183426.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hardware_internship&utm_content=%E5%B5%8C%E5%85%A5%E5%BC%8F%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 杭州 | 2026-12-01 | — |
 | ↳ | **[卓越实习生-电源控制算法工程师(J18562)](https://jinliqiuzhi.com/jobs/1183425.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hardware_internship&utm_content=%E5%B5%8C%E5%85%A5%E5%BC%8F%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 杭州 | 2026-12-01 | — |
-| **哈啰出行** | **[平台研发实习生（底软与硬件）-【自动驾驶】(J21889)](https://jinliqiuzhi.com/jobs/1166211.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hardware_internship&utm_content=%E5%B5%8C%E5%85%A5%E5%BC%8F%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 上海 | 2026-11-23 | — |
-| **玻色量子** | **[嵌入式软件实习生](https://jinliqiuzhi.com/jobs/1166098.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hardware_internship&utm_content=%E5%B5%8C%E5%85%A5%E5%BC%8F%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B%E5%B8%88)** | — | 2026-11-23 | — |
-| **安克创新** | **[传感器软件实习生](https://jinliqiuzhi.com/jobs/1165460.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hardware_internship&utm_content=%E5%B5%8C%E5%85%A5%E5%BC%8F%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 深圳、北京 | 2026-11-23 | — |
 
 ## 硬件工程师
 
@@ -120,7 +117,6 @@
 |---|---|---|---|---|
 | **Corning** | **[Optical Engineering Intern](https://jinliqiuzhi.com/jobs/1203987.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hardware_internship&utm_content=%E5%85%89%E5%AD%A6%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 上海 | 2026-12-11 | — |
 | **立讯技术** | **[光学仿真实习生](https://jinliqiuzhi.com/jobs/1205732.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hardware_internship&utm_content=%E5%85%89%E5%AD%A6%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 东莞 | 2026-12-10 | — |
-| **安克创新** | **[光电系统实习生](https://jinliqiuzhi.com/jobs/1165459.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hardware_internship&utm_content=%E5%85%89%E5%AD%A6%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 深圳 | 2026-11-23 | — |
 
 ## 电源工程师
 
