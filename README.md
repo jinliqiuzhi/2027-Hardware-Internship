@@ -1,8 +1,8 @@
 # 2027 电子硬件实习岗位清单（每日更新）· 锦鲤求职
 
-最近 30 天企业官网新发布的电子硬件方向的实习岗位，兼顾 2026 届春招补录与 2027 届实习，共 **56** 个，每天自动更新。
+最近 30 天企业官网新发布的电子硬件方向的实习岗位，兼顾 2026 届春招补录与 2027 届实习，共 **58** 个，每天自动更新。
 
-最近更新：**2026-12-24**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2026-12-25**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<p>本页仅展示最新 <b>56</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/directions/intern/hardware.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_hardware_internship">锦鲤求职 · 电子硬件实习全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
+<p>本页仅展示最新 <b>58</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/directions/intern/hardware.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_hardware_internship">锦鲤求职 · 电子硬件实习全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
 
 <p>
   <a href="https://jinliqiuzhi.com/jobs/directions/intern/hardware.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_hardware_internship">
@@ -35,10 +35,10 @@
 - [驱动开发工程师](#驱动开发工程师)（4）
 - [系统集成](#系统集成)（4）
 - [射频工程师](#射频工程师)（4）
-- [光学工程师](#光学工程师)（2）
+- [光学工程师](#光学工程师)（3）
 - [电源工程师](#电源工程师)（2）
-- [PCB工程师](#pcb工程师)（1）
-- [其他](#其他)（6）
+- [DSP开发](#dsp开发)（1）
+- [其他](#其他)（7）
 
 ## 嵌入式软件工程师
 
@@ -114,6 +114,7 @@
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **玻色量子** | **[光学实习生](https://jinliqiuzhi.com/jobs/1223613.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hardware_internship&utm_content=%E5%85%89%E5%AD%A6%E5%B7%A5%E7%A8%8B%E5%B8%88)** | — | 2026-12-24 | — |
 | **Corning** | **[Optical Engineering Intern](https://jinliqiuzhi.com/jobs/1203987.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hardware_internship&utm_content=%E5%85%89%E5%AD%A6%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 上海 | 2026-12-11 | — |
 | **立讯技术** | **[光学仿真实习生](https://jinliqiuzhi.com/jobs/1205732.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hardware_internship&utm_content=%E5%85%89%E5%AD%A6%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 东莞 | 2026-12-10 | — |
 
@@ -124,11 +125,11 @@
 | **零跑汽车** | **[卓越实习生-电源硬件工程师(J18563)](https://jinliqiuzhi.com/jobs/1183424.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hardware_internship&utm_content=%E7%94%B5%E6%BA%90%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 杭州 | 2026-12-01 | — |
 | **均胜电子** | **[【Intern】项目支持实习生](https://jinliqiuzhi.com/jobs/1183185.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hardware_internship&utm_content=%E7%94%B5%E6%BA%90%E5%B7%A5%E7%A8%8B%E5%B8%88)** | — | 2026-12-01 | — |
 
-## PCB工程师
+## DSP开发
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
-| **立讯技术** | **[PCB Layout实习生](https://jinliqiuzhi.com/jobs/1205733.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hardware_internship&utm_content=PCB%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 东莞 | 2026-12-10 | — |
+| **海栎创** | **[音频算法实习生（DSP方向）](https://jinliqiuzhi.com/jobs/1225059.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hardware_internship&utm_content=DSP%E5%BC%80%E5%8F%91)** | 上海 | 2026-12-24 | — |
 
 ## 其他
 
@@ -139,6 +140,7 @@
 | **英搏尔** | **[AI实习生](https://jinliqiuzhi.com/jobs/1187477.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hardware_internship&utm_content=other)** | 珠海 | 2026-12-03 | — |
 | **观宇芯算** | **[星载存储系统研发实习生](https://jinliqiuzhi.com/jobs/1186120.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hardware_internship&utm_content=other)** | 北京 | 2026-12-01 | — |
 | **均胜电子** | **[【Intern】软件需求实习生](https://jinliqiuzhi.com/jobs/1183186.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hardware_internship&utm_content=other)** | — | 2026-11-30 | — |
+| **立讯技术** | **[PCB Layout实习生](https://jinliqiuzhi.com/jobs/1205733.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hardware_internship&utm_content=PCB%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 东莞 | 2026-12-10 | — |
 | **卧安机器人** | **[嵌入式开发实习生（MCU）](https://jinliqiuzhi.com/jobs/1193553.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hardware_internship&utm_content=%E5%8D%95%E7%89%87%E6%9C%BA)** | 深圳 | 2026-12-04 | — |
 
 ## 按方向看（锦鲤求职全职类岗位矩阵）
