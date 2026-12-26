@@ -1,7 +1,332 @@
 {
-  "updated": "2026-12-25",
-  "from": "2026-11-26",
+  "updated": "2026-12-26",
+  "from": "2026-11-27",
   "jobs": [
+    {
+      "id": 1226262,
+      "title": "电机软件开发工程师_BCSC",
+      "company": "博世集团",
+      "brand": "博世",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/48cocE30inch2ndwNd2ycOw5.png",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/bosch/150946#/job/99f84e96-8942-4b2f-b4d0-119e7c93b403",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "电子/硬件开发",
+      "category_l3": "嵌入式软件工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "电气工程及其自动化",
+        "自动化"
+      ],
+      "graduation_requirement": "电力电子/自动化相关专业在读本科或硕士学生。",
+      "major_requirement": "电力电子/自动化相关专业在读本科或硕士学生。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "基于模型开发方法",
+        "功率电子调制算法，如MTPA、SVPWM、PID等",
+        "DC/AC逆变器、DC/DC变换器或充电器等相关知识",
+        "C语言/C++语言/汇编语言等软件语言编程基础",
+        "基于模型设计开发流程",
+        "软件测试方法",
+        "TI(C2000系列)或Infineon微控制器应用",
+        "英语沟通能力"
+      ],
+      "posted_at": "2026-12-25T03:35:03",
+      "first_seen_at": "2026-12-25T20:43:56.334733",
+      "last_seen_at": "2026-12-25T20:49:41.676553"
+    },
+    {
+      "id": 1226261,
+      "title": "电机软件开发工程师_BCSC",
+      "company": "博世集团",
+      "brand": "博世",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/48cocE30inch2ndwNd2ycOw5.png",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/bosch/150946#/job/1363b825-ce8d-4228-9f6e-06b27ba211f9",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "电子/硬件开发",
+      "category_l3": "嵌入式软件工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "电气工程及其自动化",
+        "自动化"
+      ],
+      "graduation_requirement": "电力电子/自动化相关专业在读本科或硕士学生。",
+      "major_requirement": "电力电子/自动化相关专业在读本科或硕士学生。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "功率电子调制算法，如MTPA、SVPWM、PID等",
+        "基于模型开发方法",
+        "DC/AC逆变器、DC/DC变换器或充电器等相关知识",
+        "C语言/C++语言/汇编语言等软件语言编程基础",
+        "基于模型设计开发流程",
+        "软件测试方法",
+        "TI(C2000系列)或Infineon微控制器应用",
+        "英语沟通能力"
+      ],
+      "posted_at": "2026-12-25T03:35:03",
+      "first_seen_at": "2026-12-25T20:43:56.334733",
+      "last_seen_at": "2026-12-25T20:49:41.735274"
+    },
+    {
+      "id": 1225529,
+      "title": "电机软件开发工程师_BCSC",
+      "company": "博世（中国）投资有限公司",
+      "brand": "博世",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/48cocE30inch2ndwNd2ycOw5.png",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/bosch/150946#/job/99f84e96-8942-4b2f-b4d0-119e7c93b403",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "电子/硬件开发",
+      "category_l3": "嵌入式软件工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "电气工程及其自动化",
+        "自动化"
+      ],
+      "graduation_requirement": "电力电子/自动化相关专业在读本科或硕士学生。",
+      "major_requirement": "电力电子/自动化相关专业在读本科或硕士学生。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "基于模型开发方法",
+        "功率电子调制算法，如MTPA、SVPWM、PID等",
+        "DC/AC逆变器、DC/DC变换器或充电器等相关知识",
+        "C语言",
+        "C++语言",
+        "汇编语言",
+        "基于模型设计开发流程",
+        "软件测试方法",
+        "TI(C2000系列)或Infineon微控制器应用",
+        "英语沟通能力"
+      ],
+      "posted_at": "2026-12-25T03:35:03",
+      "first_seen_at": "2026-12-25T19:10:05.662523",
+      "last_seen_at": "2026-12-25T19:14:57.335728"
+    },
+    {
+      "id": 1225528,
+      "title": "电机软件开发工程师_BCSC",
+      "company": "博世集团",
+      "brand": "博世",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/48cocE30inch2ndwNd2ycOw5.png",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/bosch/150946#/job/1363b825-ce8d-4228-9f6e-06b27ba211f9",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "电子/硬件开发",
+      "category_l3": "嵌入式软件工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "工学",
+        "自动化"
+      ],
+      "graduation_requirement": "电力电子/自动化相关专业在读本科或硕士学生。",
+      "major_requirement": "电力电子/自动化相关专业在读本科或硕士学生。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "基于模型开发方法",
+        "功率电子调制算法，如MTPA、SVPWM、PID等",
+        "DC/AC逆变器、DC/DC变换器或充电器等相关知识",
+        "C语言/C++语言/汇编语言等软件语言编程基础",
+        "基于模型设计开发流程",
+        "软件测试方法",
+        "TI(C2000系列)或Infineon微控制器应用",
+        "英语沟通能力"
+      ],
+      "posted_at": "2026-12-25T03:35:03",
+      "first_seen_at": "2026-12-25T19:10:05.662523",
+      "last_seen_at": "2026-12-25T19:14:44.091529"
+    },
+    {
+      "id": 1226573,
+      "title": "Hefei_AI Frontier Intern_43012233",
+      "company": "大众酷翼（北京）科技有限公司",
+      "brand": "大众酷翼科技",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1YsBA24pHfYiZKmZKXmLlV.png",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/vwa/142785#/job/0a476489-0cfa-47d1-ab67-44552ab73dd5",
+      "status": "open",
+      "cities": [
+        "合肥"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "安徽",
+          "city": "合肥"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "电子/硬件开发",
+      "category_l3": "嵌入式软件工程师",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Fluent English"
+      ],
+      "posted_at": "2026-12-25T03:22:58",
+      "first_seen_at": "2026-12-25T21:05:47.757572",
+      "last_seen_at": "2026-12-25T21:07:12.817315"
+    },
+    {
+      "id": 1225655,
+      "title": "车身电控软件开发工程师",
+      "company": "小米集团",
+      "brand": "小米",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2wbcHR3w5Opv2bfGSk2oJkZq.png",
+      "company_tags": [
+        "internet",
+        "listed"
+      ],
+      "url": "https://mi.jobs.feishu.cn/internship/position/7723176190472096051/detail",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "电子/硬件开发",
+      "category_l3": "嵌入式软件工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "自动化",
+        "软件工程"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "本科或以上，电子电气、软件工程、通讯工程、车辆工程、自动化等相关专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Matlab/Simulink建模",
+        "基于AutoSar架构的软件开发和软件集成",
+        "各种整车通信，包括CAN，LIN，Ethernet",
+        "UDS及EOL",
+        "OTA",
+        "常见标定和测试工具，如INCA，CANape，CANoe等"
+      ],
+      "posted_at": "2026-12-25T01:53:36.301000",
+      "first_seen_at": "2026-12-25T19:21:31.273861",
+      "last_seen_at": "2026-12-25T19:22:20.234807"
+    },
     {
       "id": 1223613,
       "title": "光学实习生",
@@ -51,7 +376,7 @@
       ],
       "posted_at": "2026-12-24T08:25:40",
       "first_seen_at": "2026-12-24T19:05:31.862714",
-      "last_seen_at": "2026-12-24T19:06:19.147095"
+      "last_seen_at": "2026-12-25T19:05:11.569835"
     },
     {
       "id": 1225059,
@@ -114,7 +439,7 @@
       ],
       "posted_at": "2026-12-24T02:55:28",
       "first_seen_at": "2026-12-24T21:41:03.845419",
-      "last_seen_at": "2026-12-24T21:42:06.981246"
+      "last_seen_at": "2026-12-25T21:32:43.153486"
     },
     {
       "id": 1223204,
@@ -175,11 +500,11 @@
       ],
       "posted_at": "2026-12-23T02:55:19",
       "first_seen_at": "2026-12-23T21:14:52.393996",
-      "last_seen_at": "2026-12-24T21:18:50.067809"
+      "last_seen_at": "2026-12-25T21:24:25.430911"
     },
     {
       "id": 1221603,
-      "title": "电子应用开发实习生（硬件方向）—PT",
+      "title": "电子应用开发实习生-PT",
       "company": "博世集团",
       "brand": "博世",
       "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/48cocE30inch2ndwNd2ycOw5.png",
@@ -214,7 +539,7 @@
         "微电子科学与工程",
         "自动化"
       ],
-      "graduation_requirement": "电子工程、通信工程、自动化、微电子等相关专业，本科及以上学历在读；",
+      "graduation_requirement": "本科及以上学历在读",
       "major_requirement": "电子工程、通信工程、自动化、微电子等相关专业，本科及以上学历在读；",
       "major_status": "required",
       "overseas_students": null,
@@ -227,20 +552,22 @@
       "salary_min": null,
       "salary_max": null,
       "skills": [
-        "模拟电路、数字电路",
+        "模拟电路",
+        "数字电路",
         "实验室电源、电子负载、多通道示波器、电流钳等常用测试设备",
         "电路搭建",
         "焊接",
         "调试",
         "办公软件Office",
-        "电路仿真软件LTspice等",
+        "电路仿真软件LTspice",
         "各类AI工具",
         "文档的编写",
-        "数据处理和优化"
+        "数据处理和优化",
+        "沟通表达能力"
       ],
       "posted_at": "2026-12-23T00:56:42",
       "first_seen_at": "2026-12-23T19:07:31.744410",
-      "last_seen_at": "2026-12-24T19:07:35.480390"
+      "last_seen_at": "2026-12-25T19:55:39.997927"
     },
     {
       "id": 1217851,
@@ -302,60 +629,7 @@
       ],
       "posted_at": "2026-12-21T09:33:32",
       "first_seen_at": "2026-12-21T19:27:18.865698",
-      "last_seen_at": "2026-12-24T19:25:17.984503"
-    },
-    {
-      "id": 1217366,
-      "title": "电机软件开发工程师-BCSC",
-      "company": "博世集团",
-      "brand": "博世",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/48cocE30inch2ndwNd2ycOw5.png",
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://app.mokahr.com/campus-recruitment/bosch/168626#/job/f7c74b62-9947-458e-818d-d61adb23d316",
-      "status": "open",
-      "cities": [],
-      "locations": [],
-      "recruit_type": "intern",
-      "category": "技术",
-      "subcategory": "电子/硬件开发",
-      "category_l3": "嵌入式软件工程师",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [
-        "电气工程及其自动化",
-        "自动化"
-      ],
-      "graduation_requirement": "电力电子/自动化相关专业在读本科或硕士学生。",
-      "major_requirement": "电力电子/自动化相关专业在读本科或硕士学生。",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "DC/AC逆变器、DC/DC变换器或充电器等相关知识",
-        "C语言/C++语言/汇编语言等软件语言编程基础",
-        "基于模型设计开发流程",
-        "软件测试方法",
-        "TI(C2000系列)或Infineon微控制器应用",
-        "基于模型开发方法",
-        "功率电子调制算法，如MTPA、SVPWM、PID等",
-        "英语沟通能力"
-      ],
-      "posted_at": "2026-12-21T05:09:45",
-      "first_seen_at": "2026-12-21T19:07:29.850981",
-      "last_seen_at": "2026-12-24T19:07:35.480390"
+      "last_seen_at": "2026-12-25T19:25:14.443810"
     },
     {
       "id": 1217991,
@@ -417,7 +691,7 @@
       ],
       "posted_at": "2026-12-20T21:19:47",
       "first_seen_at": "2026-12-21T19:39:57.411406",
-      "last_seen_at": "2026-12-24T19:53:36.660940"
+      "last_seen_at": "2026-12-25T20:07:45.120773"
     },
     {
       "id": 1218000,
@@ -467,278 +741,7 @@
       "skills": [],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T19:19:11.586125",
-      "last_seen_at": "2026-12-24T19:31:09.779722"
-    },
-    {
-      "id": 1216566,
-      "title": "车载以太网嵌入式软件开发实习生_XC",
-      "company": "博世集团",
-      "brand": "博世",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/48cocE30inch2ndwNd2ycOw5.png",
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://app.mokahr.com/campus-recruitment/bosch/75909#/job/e6929a34-40fb-43d8-b555-b305b1d1c0b0",
-      "status": "open",
-      "cities": [
-        "苏州",
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "江苏",
-          "city": "苏州"
-        },
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "技术",
-      "subcategory": "电子/硬件开发",
-      "category_l3": "驱动开发工程师",
-      "education_min": "master",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [
-        "电子信息类",
-        "电信工程及管理",
-        "计算机类"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "计算机，电信或相关电子类专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "TCP/IP",
-        "OSI网络模型",
-        "包转发和过滤方法",
-        "DNS/ARP/iptables",
-        "PHY",
-        "交换机及Linux/QNX平台网卡驱动的开发和调试",
-        "交换机功能配置",
-        "固件升级",
-        "C/C++编程和debug技能",
-        "多线程编程",
-        "英文芯片手册和技术文档",
-        "口语能交流"
-      ],
-      "posted_at": "2026-12-18T12:50:20",
-      "first_seen_at": "2026-12-18T21:22:01.017928",
-      "last_seen_at": "2026-12-24T21:16:58.161754"
-    },
-    {
-      "id": 1216565,
-      "title": "嵌入式通信软件开发实习生_XC",
-      "company": "博世集团",
-      "brand": "博世",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/48cocE30inch2ndwNd2ycOw5.png",
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://app.mokahr.com/campus-recruitment/bosch/75909#/job/35e69827-6b87-40cf-86e2-1c2f17b31bc8",
-      "status": "open",
-      "cities": [
-        "苏州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "江苏",
-          "city": "苏州"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "技术",
-      "subcategory": "电子/硬件开发",
-      "category_l3": "嵌入式软件工程师",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [
-        "电子信息类",
-        "通信工程",
-        "自动化",
-        "计算机类",
-        "软件工程"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "本科及以上学历，计算机、软件工程、电子信息、自动化、通信等相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "C/C++ 编程",
-        "Modern C++ 基本特性",
-        "编码风格",
-        "调试",
-        "操作系统基本原理",
-        "多线程/并发编程基础概念",
-        "TCP/IP 网络基础知识",
-        "Socket 编程",
-        "网络通信",
-        "Linux 或 QNX 操作系统基本概念（进程、线程、文件系统、驱动等）",
-        "常见通信协议（如 ETH、CAN、SPI 等）的基本概念",
-        "Git 等基本开发工具",
-        "英文技术文档阅读"
-      ],
-      "posted_at": "2026-12-18T12:50:20",
-      "first_seen_at": "2026-12-18T21:22:01.017928",
-      "last_seen_at": "2026-12-24T21:16:58.161754"
-    },
-    {
-      "id": 1216564,
-      "title": "软件架构与集成实习生_XC",
-      "company": "博世集团",
-      "brand": "博世",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/48cocE30inch2ndwNd2ycOw5.png",
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://app.mokahr.com/campus-recruitment/bosch/75909#/job/8bbad37c-3caf-48c8-8a19-912c89d3c92a",
-      "status": "open",
-      "cities": [
-        "苏州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "江苏",
-          "city": "苏州"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "技术",
-      "subcategory": "电子/硬件开发",
-      "category_l3": "嵌入式软件工程师",
-      "education_min": "master",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [
-        "计算机类",
-        "软件工程"
-      ],
-      "graduation_requirement": "计算机、电子、软件工程等相关专业在读。",
-      "major_requirement": "计算机、电子、软件工程等相关专业在读。",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "C++",
-        "Python",
-        "自动化脚本",
-        "中间件相关概念，如通信、序列化、SOME/IP、DDS 中的至少一项",
-        "Git 和 Jenkins 或其他 CI 工具",
-        "Linux 开发环境与常用调试手段",
-        "英文文档读写与沟通能力"
-      ],
-      "posted_at": "2026-12-18T12:50:20",
-      "first_seen_at": "2026-12-18T21:22:01.017928",
-      "last_seen_at": "2026-12-24T21:16:58.161754"
-    },
-    {
-      "id": 1216551,
-      "title": "AUTOSAR嵌入式软件开发实习生_XC",
-      "company": "罗伯特·博世有限公司（BOSCH）",
-      "brand": "罗伯特·博世",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/48cocE30inch2ndwNd2ycOw5.png",
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://app.mokahr.com/campus-recruitment/bosch/75909#/job/fda03a7e-ae7d-4c91-b199-207ab1c3ca2a",
-      "status": "open",
-      "cities": [
-        "苏州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "江苏",
-          "city": "苏州"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "技术",
-      "subcategory": "电子/硬件开发",
-      "category_l3": "嵌入式软件工程师",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [
-        "电子信息类",
-        "通信工程",
-        "自动化",
-        "计算机类",
-        "软件工程"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "计算机、软件工程、电子信息、自动化、通信等相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "嵌入式基础",
-        "C 语言编程",
-        "嵌入式调试方法",
-        "编码风格",
-        "问题定位习惯",
-        "MCU 工作原理（中断、定时器、GPIO、时钟、内存、复位等）",
-        "硬件接口认知",
-        "实时操作系统基本概念（任务/线程、调度、信号量、消息队列、中断与临界区等）",
-        "嵌入式软件开发流程",
-        "交叉编译",
-        "烧录",
-        "基础调试工具的使用",
-        "常见外设接口（如 UART、SPI、I2C、CAN、GPIO 等）",
-        "英文技术文档、芯片手册与规范资料阅读"
-      ],
-      "posted_at": "2026-12-18T12:50:20",
-      "first_seen_at": "2026-12-18T21:22:01.017928",
-      "last_seen_at": "2026-12-24T21:16:58.161754"
+      "last_seen_at": "2026-12-25T19:25:07.031503"
     },
     {
       "id": 1213539,
@@ -798,7 +801,7 @@
       ],
       "posted_at": "2026-12-17T03:00:59.871000",
       "first_seen_at": "2026-12-17T19:18:58.724229",
-      "last_seen_at": "2026-12-24T19:19:06.185195"
+      "last_seen_at": "2026-12-25T19:21:31.273861"
     },
     {
       "id": 1213913,
@@ -872,7 +875,7 @@
       ],
       "posted_at": "2026-12-17T02:11:05",
       "first_seen_at": "2026-12-17T19:31:17.188970",
-      "last_seen_at": "2026-12-24T20:33:06.738586"
+      "last_seen_at": "2026-12-25T20:56:23.473511"
     },
     {
       "id": 1214600,
@@ -942,7 +945,7 @@
       ],
       "posted_at": "2026-12-16T16:00:00",
       "first_seen_at": "2026-12-17T20:43:15.181864",
-      "last_seen_at": "2026-12-24T20:54:23.811002"
+      "last_seen_at": "2026-12-25T20:54:36.609220"
     },
     {
       "id": 1212111,
@@ -1015,7 +1018,7 @@
       ],
       "posted_at": "2026-12-16T02:53:07",
       "first_seen_at": "2026-12-16T20:30:23.790194",
-      "last_seen_at": "2026-12-24T20:42:44.652057"
+      "last_seen_at": "2026-12-25T20:43:41.515340"
     },
     {
       "id": 1211044,
@@ -1071,7 +1074,7 @@
       ],
       "posted_at": "2026-12-15T22:18:54",
       "first_seen_at": "2026-12-16T19:01:02.427812",
-      "last_seen_at": "2026-12-24T19:01:07.633859"
+      "last_seen_at": "2026-12-25T19:01:07.208214"
     },
     {
       "id": 1206281,
@@ -1134,7 +1137,7 @@
       ],
       "posted_at": "2026-12-13T21:54:42.136000",
       "first_seen_at": "2026-12-14T19:05:34.468209",
-      "last_seen_at": "2026-12-24T19:05:33.081117"
+      "last_seen_at": "2026-12-25T19:08:12.241297"
     },
     {
       "id": 1206079,
@@ -1217,7 +1220,7 @@
       ],
       "posted_at": "2026-12-12T06:40:55",
       "first_seen_at": "2026-12-12T21:50:21.273029",
-      "last_seen_at": "2026-12-24T21:56:24.357060"
+      "last_seen_at": "2026-12-25T21:54:22.283276"
     },
     {
       "id": 1205575,
@@ -1276,7 +1279,7 @@
       ],
       "posted_at": "2026-12-11T09:40:59",
       "first_seen_at": "2026-12-11T21:58:21.553842",
-      "last_seen_at": "2026-12-24T21:11:21.144234"
+      "last_seen_at": "2026-12-25T21:10:57.339425"
     },
     {
       "id": 1215351,
@@ -1335,7 +1338,7 @@
       ],
       "posted_at": "2026-12-10T22:52:37.388000",
       "first_seen_at": "2026-12-18T19:21:04.443503",
-      "last_seen_at": "2026-12-24T19:19:06.185195"
+      "last_seen_at": "2026-12-25T19:21:31.273861"
     },
     {
       "id": 1205080,
@@ -1388,7 +1391,7 @@
       ],
       "posted_at": "2026-12-10T16:00:00",
       "first_seen_at": "2026-12-11T20:52:13.989904",
-      "last_seen_at": "2026-12-24T20:26:58.931908"
+      "last_seen_at": "2026-12-25T21:16:21.990969"
     },
     {
       "id": 1203987,
@@ -1443,7 +1446,7 @@
       ],
       "posted_at": "2026-12-10T16:00:00",
       "first_seen_at": "2026-12-11T19:02:28.911840",
-      "last_seen_at": "2026-12-24T19:10:47.735330"
+      "last_seen_at": "2026-12-25T19:09:24.377118"
     },
     {
       "id": 1205733,
@@ -1508,7 +1511,7 @@
       ],
       "posted_at": "2026-12-10T08:46:36",
       "first_seen_at": "2026-12-12T01:06:58.132269",
-      "last_seen_at": "2026-12-24T21:56:35.644736"
+      "last_seen_at": "2026-12-25T21:58:04.887537"
     },
     {
       "id": 1205732,
@@ -1571,7 +1574,7 @@
       ],
       "posted_at": "2026-12-10T08:46:36",
       "first_seen_at": "2026-12-12T01:06:58.132269",
-      "last_seen_at": "2026-12-24T21:56:35.644736"
+      "last_seen_at": "2026-12-25T21:58:04.887537"
     },
     {
       "id": 1201920,
@@ -1630,7 +1633,7 @@
       ],
       "posted_at": "2026-12-10T01:11:41",
       "first_seen_at": "2026-12-10T19:26:25.518550",
-      "last_seen_at": "2026-12-24T19:21:40.460756"
+      "last_seen_at": "2026-12-25T19:21:43.075056"
     },
     {
       "id": 1201813,
@@ -1689,7 +1692,7 @@
       ],
       "posted_at": "2026-12-10T01:11:41",
       "first_seen_at": "2026-12-10T19:19:56.285829",
-      "last_seen_at": "2026-12-24T19:17:10.825162"
+      "last_seen_at": "2026-12-25T19:17:52.612963"
     },
     {
       "id": 1209337,
@@ -1747,7 +1750,7 @@
       ],
       "posted_at": "2026-12-09T22:02:06.557000",
       "first_seen_at": "2026-12-15T19:25:12.257816",
-      "last_seen_at": "2026-12-24T19:23:55.567404"
+      "last_seen_at": "2026-12-25T19:25:51.533133"
     },
     {
       "id": 1209106,
@@ -1805,11 +1808,11 @@
       ],
       "posted_at": "2026-12-09T22:02:06.557000",
       "first_seen_at": "2026-12-15T19:24:12.027726",
-      "last_seen_at": "2026-12-24T19:22:58.299034"
+      "last_seen_at": "2026-12-25T19:24:53.536999"
     },
     {
       "id": 1202084,
-      "title": "电子工程师实习",
+      "title": "机器人通信与驱动实习生",
       "company": "它石智航",
       "brand": "它石智航",
       "company_logo_url": null,
@@ -1832,17 +1835,23 @@
       "recruit_type": "intern",
       "category": "技术",
       "subcategory": "电子/硬件开发",
-      "category_l3": null,
-      "education_min": null,
+      "category_l3": "驱动开发工程师",
+      "education_min": "bachelor",
       "years_min": null,
       "years_max": null,
       "industries": [
         "互联网/软件"
       ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
+      "majors": [
+        "机电技术教育",
+        "电气类",
+        "通信工程",
+        "自动化",
+        "计算机类"
+      ],
+      "graduation_requirement": "本科及以上学历在读，电子、电气、通信、自动化、计算机、机电等相关专业；",
+      "major_requirement": "本科及以上学历在读，电子、电气、通信、自动化、计算机、机电等相关专业；",
+      "major_status": "required",
       "overseas_students": null,
       "experience_level": "fresh",
       "experience_requirement": null,
@@ -1852,10 +1861,27 @@
       "internship": null,
       "salary_min": null,
       "salary_max": null,
-      "skills": [],
+      "skills": [
+        "C/C++/Python 编程能力",
+        "驱动代码",
+        "测试脚本",
+        "Linux 环境下的基本操作",
+        "常用命令行工具",
+        "CAN",
+        "RS485",
+        "串口",
+        "以太网",
+        "USB",
+        "candump/cansend",
+        "串口调试工具",
+        "Wireshark",
+        "CANopen",
+        "Modbus-RTU",
+        "接线操作规范"
+      ],
       "posted_at": "2026-12-09T20:19:23.950000",
       "first_seen_at": "2026-12-10T19:44:11.234315",
-      "last_seen_at": "2026-12-24T19:29:35.728447"
+      "last_seen_at": "2026-12-25T19:59:17.708493"
     },
     {
       "id": 1199970,
@@ -1917,7 +1943,7 @@
       ],
       "posted_at": "2026-12-09T08:11:37.646000",
       "first_seen_at": "2026-12-09T20:07:50.699089",
-      "last_seen_at": "2026-12-24T20:19:03.216405"
+      "last_seen_at": "2026-12-25T20:16:22.502722"
     },
     {
       "id": 1199236,
@@ -1965,7 +1991,7 @@
       "skills": [],
       "posted_at": "2026-12-09T07:48:23",
       "first_seen_at": "2026-12-09T19:27:22.950929",
-      "last_seen_at": "2026-12-24T19:26:41.639894"
+      "last_seen_at": "2026-12-25T19:26:35.519969"
     },
     {
       "id": 1199238,
@@ -2015,7 +2041,7 @@
       ],
       "posted_at": "2026-12-09T07:40:06",
       "first_seen_at": "2026-12-09T19:27:22.950929",
-      "last_seen_at": "2026-12-24T19:26:41.639894"
+      "last_seen_at": "2026-12-25T19:26:35.519969"
     },
     {
       "id": 1200840,
@@ -2074,7 +2100,7 @@
       ],
       "posted_at": "2026-12-09T03:18:18",
       "first_seen_at": "2026-12-09T21:07:16.011474",
-      "last_seen_at": "2026-12-24T20:56:23.349977"
+      "last_seen_at": "2026-12-25T20:56:23.573821"
     },
     {
       "id": 1200841,
@@ -2134,7 +2160,7 @@
       ],
       "posted_at": "2026-12-09T03:12:20",
       "first_seen_at": "2026-12-09T21:07:16.011474",
-      "last_seen_at": "2026-12-24T20:56:23.349977"
+      "last_seen_at": "2026-12-25T20:56:23.573821"
     },
     {
       "id": 1201414,
@@ -2197,7 +2223,7 @@
       ],
       "posted_at": "2026-12-09T02:53:12",
       "first_seen_at": "2026-12-09T22:07:03.026392",
-      "last_seen_at": "2026-12-24T21:56:31.925411"
+      "last_seen_at": "2026-12-25T21:54:29.572018"
     },
     {
       "id": 1198888,
@@ -2277,7 +2303,7 @@
       ],
       "posted_at": "2026-12-08T22:54:43.649000",
       "first_seen_at": "2026-12-09T19:07:03.471708",
-      "last_seen_at": "2026-12-24T19:14:45.526813"
+      "last_seen_at": "2026-12-25T19:16:40.539493"
     },
     {
       "id": 1197191,
@@ -2345,7 +2371,7 @@
       ],
       "posted_at": "2026-12-07T23:02:30.339000",
       "first_seen_at": "2026-12-08T19:35:26.780578",
-      "last_seen_at": "2026-12-24T19:23:54.082174"
+      "last_seen_at": "2026-12-25T19:25:50.076909"
     },
     {
       "id": 1197119,
@@ -2412,7 +2438,7 @@
       ],
       "posted_at": "2026-12-07T23:02:30.339000",
       "first_seen_at": "2026-12-08T19:34:59.410371",
-      "last_seen_at": "2026-12-24T19:23:17.172899"
+      "last_seen_at": "2026-12-25T19:25:14.597402"
     },
     {
       "id": 1197015,
@@ -2467,7 +2493,7 @@
       ],
       "posted_at": "2026-12-07T18:07:02.830000",
       "first_seen_at": "2026-12-08T19:29:26.899077",
-      "last_seen_at": "2026-12-24T19:19:06.185195"
+      "last_seen_at": "2026-12-25T19:21:31.273861"
     },
     {
       "id": 1197016,
@@ -2527,7 +2553,7 @@
       ],
       "posted_at": "2026-12-07T04:55:22.563000",
       "first_seen_at": "2026-12-08T19:29:26.899077",
-      "last_seen_at": "2026-12-24T19:19:06.185195"
+      "last_seen_at": "2026-12-25T19:21:31.273861"
     },
     {
       "id": 1194782,
@@ -2592,7 +2618,7 @@
       ],
       "posted_at": "2026-12-07T04:25:53.417000",
       "first_seen_at": "2026-12-07T19:29:55.307644",
-      "last_seen_at": "2026-12-24T19:19:56.008341"
+      "last_seen_at": "2026-12-25T19:21:59.026583"
     },
     {
       "id": 1201777,
@@ -2656,7 +2682,7 @@
       ],
       "posted_at": "2026-12-06T21:55:54.820000",
       "first_seen_at": "2026-12-10T19:14:19.284240",
-      "last_seen_at": "2026-12-24T19:09:38.435285"
+      "last_seen_at": "2026-12-25T19:11:40.206028"
     },
     {
       "id": 1193553,
@@ -2720,7 +2746,7 @@
       ],
       "posted_at": "2026-12-04T11:36:38",
       "first_seen_at": "2026-12-04T21:52:20.709591",
-      "last_seen_at": "2026-12-24T22:27:02.110110"
+      "last_seen_at": "2026-12-25T22:25:46.658954"
     },
     {
       "id": 1187477,
@@ -2779,7 +2805,7 @@
       ],
       "posted_at": "2026-12-03T01:53:21",
       "first_seen_at": "2026-12-03T17:37:54.246475",
-      "last_seen_at": "2026-12-24T21:14:29.102675"
+      "last_seen_at": "2026-12-25T20:40:27.728931"
     },
     {
       "id": 1186338,
@@ -2842,7 +2868,7 @@
       ],
       "posted_at": "2026-12-02T16:00:00",
       "first_seen_at": "2026-12-03T16:19:55.498229",
-      "last_seen_at": "2026-12-24T19:31:09.779722"
+      "last_seen_at": "2026-12-25T19:25:07.031503"
     },
     {
       "id": 1190961,
@@ -2901,7 +2927,7 @@
       ],
       "posted_at": "2026-12-02T05:38:35",
       "first_seen_at": "2026-12-03T19:08:49.199510",
-      "last_seen_at": "2026-12-24T20:42:11.973519"
+      "last_seen_at": "2026-12-25T20:40:23.005233"
     },
     {
       "id": 1189453,
@@ -2960,78 +2986,7 @@
       ],
       "posted_at": "2026-12-02T02:25:49",
       "first_seen_at": "2026-12-03T18:14:53.667800",
-      "last_seen_at": "2026-12-24T21:44:43.924759"
-    },
-    {
-      "id": 1194746,
-      "title": "智能座舱互联互通研发实习生-2027届",
-      "company": "小米集团",
-      "brand": "小米",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2wbcHR3w5Opv2bfGSk2oJkZq.png",
-      "company_tags": [
-        "internet",
-        "listed"
-      ],
-      "url": "https://mi.jobs.feishu.cn/internship/position/7714544594733730102/detail",
-      "status": "open",
-      "cities": [
-        "南京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "江苏",
-          "city": "南京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "技术",
-      "subcategory": "电子/硬件开发",
-      "category_l3": "嵌入式软件工程师",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "通信工程",
-        "自动化",
-        "计算机类"
-      ],
-      "graduation_requirement": "智能座舱互联互通研发实习生-2027届",
-      "major_requirement": "本科及以上学历，计算机、通信、电子、自动化等相关专业，具备扎实的计算机基础知识",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "计算机基础知识",
-        "C/C++ 开发",
-        "代码设计、调试和问题定位能力",
-        "Linux/NuttX/RTOS 等操作系统原理",
-        "多线程",
-        "消息队列",
-        "网络通信",
-        "设备驱动",
-        "TCP/IP",
-        "Bluetooth/BLE",
-        "Wi-Fi",
-        "串口",
-        "Pogopin",
-        "应用层协议栈设计"
-      ],
-      "posted_at": "2026-12-01T19:36:41.337000",
-      "first_seen_at": "2026-12-07T19:29:24.385280",
-      "last_seen_at": "2026-12-24T19:19:06.185195"
+      "last_seen_at": "2026-12-25T21:38:47.989967"
     },
     {
       "id": 1190250,
@@ -3106,7 +3061,7 @@
       ],
       "posted_at": "2026-12-01T08:32:07",
       "first_seen_at": "2026-12-03T18:37:07.263072",
-      "last_seen_at": "2026-12-24T21:42:23.252893"
+      "last_seen_at": "2026-12-25T21:34:22.962127"
     },
     {
       "id": 1183526,
@@ -3163,7 +3118,7 @@
       ],
       "posted_at": "2026-12-01T01:05:50.941129",
       "first_seen_at": "2026-11-30T22:26:30.503765",
-      "last_seen_at": "2026-12-24T21:36:32.499688"
+      "last_seen_at": "2026-12-25T21:22:50.267219"
     },
     {
       "id": 1186120,
@@ -3219,7 +3174,7 @@
       ],
       "posted_at": "2026-11-30T20:53:29.060000",
       "first_seen_at": "2026-12-03T16:35:14.301807",
-      "last_seen_at": "2026-12-24T19:23:27.766144"
+      "last_seen_at": "2026-12-25T19:25:22.696354"
     },
     {
       "id": 1183424,
@@ -3283,7 +3238,7 @@
       ],
       "posted_at": "2026-11-30T18:17:34",
       "first_seen_at": "2026-11-30T22:08:28.098271",
-      "last_seen_at": "2026-12-24T21:42:23.252893"
+      "last_seen_at": "2026-12-25T21:34:22.962127"
     },
     {
       "id": 1183426,
@@ -3347,7 +3302,7 @@
       ],
       "posted_at": "2026-11-30T18:11:59",
       "first_seen_at": "2026-11-30T22:08:28.098271",
-      "last_seen_at": "2026-12-24T21:42:23.252893"
+      "last_seen_at": "2026-12-25T21:34:22.962127"
     },
     {
       "id": 1183425,
@@ -3411,7 +3366,7 @@
       ],
       "posted_at": "2026-11-30T18:11:59",
       "first_seen_at": "2026-11-30T22:08:28.098271",
-      "last_seen_at": "2026-12-24T21:42:23.252893"
+      "last_seen_at": "2026-12-25T21:34:22.962127"
     },
     {
       "id": 1183185,
@@ -3461,7 +3416,7 @@
       ],
       "posted_at": "2026-11-30T17:18:09",
       "first_seen_at": "2026-11-30T21:38:17.965433",
-      "last_seen_at": "2026-12-24T19:50:01.415135"
+      "last_seen_at": "2026-12-25T19:49:27.995764"
     },
     {
       "id": 1183186,
@@ -3519,7 +3474,7 @@
       ],
       "posted_at": "2026-11-30T14:52:37",
       "first_seen_at": "2026-11-30T21:38:17.965433",
-      "last_seen_at": "2026-12-24T19:50:01.415135"
+      "last_seen_at": "2026-12-25T19:49:27.995764"
     },
     {
       "id": 1183194,
@@ -3589,7 +3544,7 @@
       ],
       "posted_at": "2026-11-30T03:01:32.286000",
       "first_seen_at": "2026-11-30T21:38:53.281145",
-      "last_seen_at": "2026-12-24T19:05:33.081117"
+      "last_seen_at": "2026-12-25T19:08:12.241297"
     }
   ]
 }
