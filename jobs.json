@@ -1,7 +1,67 @@
 {
-  "updated": "2026-12-31",
-  "from": "2026-12-02",
+  "updated": "2027-01-01",
+  "from": "2026-12-03",
   "jobs": [
+    {
+      "id": 1233248,
+      "title": "嵌入式软件实习生",
+      "company": "观宇芯算",
+      "brand": "观宇芯算",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/46GukRvEZcOXaruq14NpGw.ico",
+      "company_tags": [],
+      "url": "https://qcnaaemidt0k.jobs.feishu.cn/index/position/7725362055713704235/detail",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "电子/硬件开发",
+      "category_l3": "嵌入式软件工程师",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "电子信息类",
+        "通信工程",
+        "自动化",
+        "计算机类",
+        "电子与计算机工程"
+      ],
+      "graduation_requirement": "在校硕士，计算机 /自动化 / 通信 / 电子信息 / 控制 等相关专业；",
+      "major_requirement": "在校硕士，计算机 /自动化 / 通信 / 电子信息 / 控制 等相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "C语言",
+        "常见的数据结构",
+        "Linux系统",
+        "CAN、RS–422/485、UART、SPI / I²C、以太网等总线协议",
+        "嵌入式微处理器原理",
+        "阅读芯片手册、数据手册等内容"
+      ],
+      "posted_at": "2026-12-30T23:16:14.442000",
+      "first_seen_at": "2026-12-31T19:27:29.336248",
+      "last_seen_at": "2026-12-31T19:28:32.954569"
+    },
     {
       "id": 1232063,
       "title": "Humanoid_Intern（太仓）",
@@ -49,7 +109,7 @@
       "skills": [],
       "posted_at": "2026-12-29T16:00:00",
       "first_seen_at": "2026-12-30T20:16:19.900598",
-      "last_seen_at": "2026-12-30T20:18:13.452082"
+      "last_seen_at": "2026-12-31T20:11:23.938439"
     },
     {
       "id": 1230250,
@@ -103,7 +163,7 @@
       ],
       "posted_at": "2026-12-29T03:26:54",
       "first_seen_at": "2026-12-29T20:35:31.799215",
-      "last_seen_at": "2026-12-30T20:31:06.100171"
+      "last_seen_at": "2026-12-31T22:37:21.804890"
     },
     {
       "id": 1228779,
@@ -177,7 +237,7 @@
       ],
       "posted_at": "2026-12-28T06:48:53",
       "first_seen_at": "2026-12-28T21:14:24.374473",
-      "last_seen_at": "2026-12-30T20:48:23.136390"
+      "last_seen_at": "2026-12-31T21:04:23.467135"
     },
     {
       "id": 1228477,
@@ -243,7 +303,7 @@
       ],
       "posted_at": "2026-12-28T03:26:55",
       "first_seen_at": "2026-12-28T20:50:56.417604",
-      "last_seen_at": "2026-12-30T20:51:04.335690"
+      "last_seen_at": "2026-12-31T20:20:42.693249"
     },
     {
       "id": 1227635,
@@ -303,7 +363,7 @@
       ],
       "posted_at": "2026-12-27T23:27:59.202000",
       "first_seen_at": "2026-12-28T19:22:30.390937",
-      "last_seen_at": "2026-12-30T19:23:41.596403"
+      "last_seen_at": "2026-12-31T19:25:13.952932"
     },
     {
       "id": 1227601,
@@ -363,7 +423,7 @@
       ],
       "posted_at": "2026-12-27T23:27:59.202000",
       "first_seen_at": "2026-12-28T19:21:29.356429",
-      "last_seen_at": "2026-12-30T19:23:07.362233"
+      "last_seen_at": "2026-12-31T19:24:49.451369"
     },
     {
       "id": 1227600,
@@ -422,7 +482,7 @@
       ],
       "posted_at": "2026-12-27T23:27:59.202000",
       "first_seen_at": "2026-12-28T19:21:27.016450",
-      "last_seen_at": "2026-12-30T19:23:05.790942"
+      "last_seen_at": "2026-12-31T19:24:46.812312"
     },
     {
       "id": 1226573,
@@ -473,7 +533,7 @@
       ],
       "posted_at": "2026-12-25T03:22:58",
       "first_seen_at": "2026-12-25T21:05:47.757572",
-      "last_seen_at": "2026-12-30T21:11:12.250812"
+      "last_seen_at": "2027-01-01T00:19:01.479497"
     },
     {
       "id": 1225655,
@@ -533,7 +593,7 @@
       ],
       "posted_at": "2026-12-25T01:53:36.301000",
       "first_seen_at": "2026-12-25T19:21:31.273861",
-      "last_seen_at": "2026-12-30T19:23:50.754961"
+      "last_seen_at": "2026-12-31T19:24:04.868143"
     },
     {
       "id": 1223613,
@@ -584,7 +644,7 @@
       ],
       "posted_at": "2026-12-24T08:25:40",
       "first_seen_at": "2026-12-24T19:05:31.862714",
-      "last_seen_at": "2026-12-30T19:04:17.884791"
+      "last_seen_at": "2026-12-31T19:14:07.004256"
     },
     {
       "id": 1225059,
@@ -647,68 +707,7 @@
       ],
       "posted_at": "2026-12-24T02:55:28",
       "first_seen_at": "2026-12-24T21:41:03.845419",
-      "last_seen_at": "2026-12-30T21:26:17.774496"
-    },
-    {
-      "id": 1223204,
-      "title": "190448-FM开发八部-软件开发工程师（实习生）-西安",
-      "company": "中兴通讯",
-      "brand": "中兴通讯",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2J5d9D4uvqhR4Ehb4y2Ac1ha.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://app.mokahr.com/recommendation-apply/zte/73988#/job/719fd547-fb36-4e94-ba1e-781e01b06e96",
-      "status": "open",
-      "cities": [
-        "西安"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "陕西",
-          "city": "西安"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "技术",
-      "subcategory": "电子/硬件开发",
-      "category_l3": "嵌入式软件工程师",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "通信",
-        "半导体/电子"
-      ],
-      "majors": [
-        "通信工程",
-        "自动化",
-        "计算机类",
-        "软件工程",
-        "网络安全与执法"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "计算机、通信、自动化、电子、网络安全、软件工程等相关专业或其他相近专业，本科及以上学历；",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "C/C++/Java/Python 中至少一种编程语言",
-        "Linux 基本操作与常用命令",
-        "嵌入式 Linux 开发的基本流程",
-        "网络基础（TCP/IP、DHCP、DNS 等）"
-      ],
-      "posted_at": "2026-12-23T02:55:19",
-      "first_seen_at": "2026-12-23T21:14:52.393996",
-      "last_seen_at": "2026-12-30T21:24:04.344083"
+      "last_seen_at": "2026-12-31T21:49:46.831291"
     },
     {
       "id": 1221603,
@@ -775,7 +774,7 @@
       ],
       "posted_at": "2026-12-23T00:56:42",
       "first_seen_at": "2026-12-23T19:07:31.744410",
-      "last_seen_at": "2026-12-30T19:10:15.452824"
+      "last_seen_at": "2026-12-31T19:21:05.598735"
     },
     {
       "id": 1217851,
@@ -837,7 +836,7 @@
       ],
       "posted_at": "2026-12-21T09:33:32",
       "first_seen_at": "2026-12-21T19:27:18.865698",
-      "last_seen_at": "2026-12-30T19:27:11.619638"
+      "last_seen_at": "2026-12-31T19:59:09.477819"
     },
     {
       "id": 1217991,
@@ -899,7 +898,7 @@
       ],
       "posted_at": "2026-12-20T21:19:47",
       "first_seen_at": "2026-12-21T19:39:57.411406",
-      "last_seen_at": "2026-12-30T19:31:21.779695"
+      "last_seen_at": "2026-12-31T20:03:39.190484"
     },
     {
       "id": 1218000,
@@ -949,7 +948,7 @@
       "skills": [],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T19:19:11.586125",
-      "last_seen_at": "2026-12-30T19:37:02.265102"
+      "last_seen_at": "2026-12-31T19:42:56.227475"
     },
     {
       "id": 1216566,
@@ -1022,7 +1021,7 @@
       ],
       "posted_at": "2026-12-18T12:50:20",
       "first_seen_at": "2026-12-18T21:22:01.017928",
-      "last_seen_at": "2026-12-30T21:22:35.618110"
+      "last_seen_at": "2027-01-01T00:36:45.910455"
     },
     {
       "id": 1216565,
@@ -1089,7 +1088,7 @@
       ],
       "posted_at": "2026-12-18T12:50:20",
       "first_seen_at": "2026-12-18T21:22:01.017928",
-      "last_seen_at": "2026-12-30T21:22:35.618110"
+      "last_seen_at": "2027-01-01T00:36:45.910455"
     },
     {
       "id": 1216564,
@@ -1156,7 +1155,7 @@
       ],
       "posted_at": "2026-12-18T12:50:20",
       "first_seen_at": "2026-12-18T21:22:01.017928",
-      "last_seen_at": "2026-12-30T21:22:35.618110"
+      "last_seen_at": "2027-01-01T00:36:45.910455"
     },
     {
       "id": 1216562,
@@ -1218,7 +1217,7 @@
       ],
       "posted_at": "2026-12-18T12:50:20",
       "first_seen_at": "2026-12-18T21:22:01.017928",
-      "last_seen_at": "2026-12-30T21:22:35.618110"
+      "last_seen_at": "2027-01-01T00:36:45.910455"
     },
     {
       "id": 1213539,
@@ -1278,7 +1277,7 @@
       ],
       "posted_at": "2026-12-17T03:00:59.871000",
       "first_seen_at": "2026-12-17T19:18:58.724229",
-      "last_seen_at": "2026-12-30T19:23:50.754961"
+      "last_seen_at": "2026-12-31T19:24:04.868143"
     },
     {
       "id": 1214600,
@@ -1348,7 +1347,7 @@
       ],
       "posted_at": "2026-12-16T16:00:00",
       "first_seen_at": "2026-12-17T20:43:15.181864",
-      "last_seen_at": "2026-12-30T20:49:17.574752"
+      "last_seen_at": "2026-12-31T20:25:16.388628"
     },
     {
       "id": 1212111,
@@ -1421,63 +1420,7 @@
       ],
       "posted_at": "2026-12-16T02:53:07",
       "first_seen_at": "2026-12-16T20:30:23.790194",
-      "last_seen_at": "2026-12-30T20:52:11.177245"
-    },
-    {
-      "id": 1211044,
-      "title": "Applications Engineer Intern",
-      "company": "NI",
-      "brand": "NI",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/ov0LnTKYhy2JUqJF4sfmGm.png",
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014423",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "技术",
-      "subcategory": "电子/硬件开发",
-      "category_l3": null,
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "机械/制造"
-      ],
-      "majors": [
-        "工学"
-      ],
-      "graduation_requirement": "Current enrollment as a junior, senior, or graduate student in communications, electronics, computer science, or a related engineering discipline",
-      "major_requirement": "Current enrollment as a junior, senior, or graduate student in communications, electronics, computer science, or a related engineering discipline",
-      "major_status": "required",
-      "overseas_students": true,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "programming language, such as C#, C++, Python, or LabVIEW",
-        "common test and measurement instruments (for example, power supplies, oscilloscopes, function generators, SMUs, VSAs, VSGs, VSTs, or VNAs)",
-        "verbal, written, and interpersonal communication skills",
-        "Mandarin and English"
-      ],
-      "posted_at": "2026-12-15T22:18:54",
-      "first_seen_at": "2026-12-16T19:01:02.427812",
-      "last_seen_at": "2026-12-30T19:09:42.072913"
+      "last_seen_at": "2026-12-31T23:15:49.599514"
     },
     {
       "id": 1206281,
@@ -1540,7 +1483,7 @@
       ],
       "posted_at": "2026-12-13T21:54:42.136000",
       "first_seen_at": "2026-12-14T19:05:34.468209",
-      "last_seen_at": "2026-12-30T19:07:28.479914"
+      "last_seen_at": "2026-12-31T19:09:41.544861"
     },
     {
       "id": 1206079,
@@ -1623,7 +1566,7 @@
       ],
       "posted_at": "2026-12-12T06:40:55",
       "first_seen_at": "2026-12-12T21:50:21.273029",
-      "last_seen_at": "2026-12-30T21:40:21.995090"
+      "last_seen_at": "2026-12-31T22:04:22.901476"
     },
     {
       "id": 1205575,
@@ -1682,7 +1625,7 @@
       ],
       "posted_at": "2026-12-11T09:40:59",
       "first_seen_at": "2026-12-11T21:58:21.553842",
-      "last_seen_at": "2026-12-30T21:17:17.953325"
+      "last_seen_at": "2027-01-01T00:30:34.730102"
     },
     {
       "id": 1205080,
@@ -1735,7 +1678,7 @@
       ],
       "posted_at": "2026-12-10T16:00:00",
       "first_seen_at": "2026-12-11T20:52:13.989904",
-      "last_seen_at": "2026-12-30T20:23:17.605357"
+      "last_seen_at": "2026-12-31T21:12:41.969230"
     },
     {
       "id": 1203987,
@@ -1790,7 +1733,7 @@
       ],
       "posted_at": "2026-12-10T16:00:00",
       "first_seen_at": "2026-12-11T19:02:28.911840",
-      "last_seen_at": "2026-12-30T19:02:41.853764"
+      "last_seen_at": "2026-12-31T19:02:59.706422"
     },
     {
       "id": 1205733,
@@ -1855,7 +1798,7 @@
       ],
       "posted_at": "2026-12-10T08:46:36",
       "first_seen_at": "2026-12-12T01:06:58.132269",
-      "last_seen_at": "2026-12-30T21:46:43.202029"
+      "last_seen_at": "2026-12-31T22:12:37.979526"
     },
     {
       "id": 1205732,
@@ -1918,7 +1861,7 @@
       ],
       "posted_at": "2026-12-10T08:46:36",
       "first_seen_at": "2026-12-12T01:06:58.132269",
-      "last_seen_at": "2026-12-30T21:46:43.202029"
+      "last_seen_at": "2026-12-31T22:12:37.979526"
     },
     {
       "id": 1201920,
@@ -1977,7 +1920,7 @@
       ],
       "posted_at": "2026-12-10T01:11:41",
       "first_seen_at": "2026-12-10T19:26:25.518550",
-      "last_seen_at": "2026-12-30T19:21:42.267968"
+      "last_seen_at": "2026-12-31T19:25:53.394574"
     },
     {
       "id": 1201813,
@@ -2036,7 +1979,7 @@
       ],
       "posted_at": "2026-12-10T01:11:41",
       "first_seen_at": "2026-12-10T19:19:56.285829",
-      "last_seen_at": "2026-12-30T19:17:10.743738"
+      "last_seen_at": "2026-12-31T19:21:11.578184"
     },
     {
       "id": 1209337,
@@ -2094,7 +2037,7 @@
       ],
       "posted_at": "2026-12-09T22:02:06.557000",
       "first_seen_at": "2026-12-15T19:25:12.257816",
-      "last_seen_at": "2026-12-30T19:27:55.749873"
+      "last_seen_at": "2026-12-31T19:28:17.213695"
     },
     {
       "id": 1209106,
@@ -2152,7 +2095,7 @@
       ],
       "posted_at": "2026-12-09T22:02:06.557000",
       "first_seen_at": "2026-12-15T19:24:12.027726",
-      "last_seen_at": "2026-12-30T19:27:02.560925"
+      "last_seen_at": "2026-12-31T19:28:08.663287"
     },
     {
       "id": 1202084,
@@ -2225,7 +2168,7 @@
       ],
       "posted_at": "2026-12-09T20:19:23.950000",
       "first_seen_at": "2026-12-10T19:44:11.234315",
-      "last_seen_at": "2026-12-30T19:34:07.025841"
+      "last_seen_at": "2026-12-31T19:33:46.773989"
     },
     {
       "id": 1199970,
@@ -2287,7 +2230,7 @@
       ],
       "posted_at": "2026-12-09T08:11:37.646000",
       "first_seen_at": "2026-12-09T20:07:50.699089",
-      "last_seen_at": "2026-12-30T20:04:22.213842"
+      "last_seen_at": "2026-12-31T19:33:05.347496"
     },
     {
       "id": 1199236,
@@ -2335,7 +2278,7 @@
       "skills": [],
       "posted_at": "2026-12-09T07:48:23",
       "first_seen_at": "2026-12-09T19:27:22.950929",
-      "last_seen_at": "2026-12-30T19:28:47.236876"
+      "last_seen_at": "2026-12-31T20:04:20.949176"
     },
     {
       "id": 1199238,
@@ -2385,126 +2328,7 @@
       ],
       "posted_at": "2026-12-09T07:40:06",
       "first_seen_at": "2026-12-09T19:27:22.950929",
-      "last_seen_at": "2026-12-30T19:28:47.236876"
-    },
-    {
-      "id": 1200840,
-      "title": "实习工程师（硬件）",
-      "company": "北京力天世技系统集成有限公司",
-      "brand": "北京力天世技系统集成",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1UqPZIMog26XFODN4vaKG4.png",
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=230643611513914292",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "技术",
-      "subcategory": "电子/硬件开发",
-      "category_l3": "硬件工程师",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "应用物理学",
-        "电子信息类",
-        "电子信息工程",
-        "通信工程",
-        "自动化",
-        "物联网工程"
-      ],
-      "graduation_requirement": "有无实习经历均可，欢迎应届生，有人带！",
-      "major_requirement": "本科及以上学历，电子信息、自动化、电气工程及自动化、通信工程、物联网工程、应用物理等相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "unlimited",
-      "experience_requirement": "有无实习经历均可，欢迎应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 100,
-      "salary_max": 150,
-      "skills": [
-        "PCB设计软件",
-        "C语言编程",
-        "英语四级",
-        "办公软件"
-      ],
-      "posted_at": "2026-12-09T03:18:18",
-      "first_seen_at": "2026-12-09T21:07:16.011474",
-      "last_seen_at": "2026-12-30T21:04:33.230334"
-    },
-    {
-      "id": 1200841,
-      "title": "实习工程师（嵌入式软件）",
-      "company": "北京力天世技系统集成有限公司",
-      "brand": "北京力天世技系统集成",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1UqPZIMog26XFODN4vaKG4.png",
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=230643461190062921",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "技术",
-      "subcategory": "电子/硬件开发",
-      "category_l3": "嵌入式软件工程师",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "电子信息类",
-        "通信工程",
-        "自动化",
-        "计算机类",
-        "软件工程",
-        "物联网工程"
-      ],
-      "graduation_requirement": "有无实习经历均可，欢迎应届生，有人带！",
-      "major_requirement": "本科及以上学历，软件工程、计算机、电子信息、自动化、通信工程、物联网工程等专业毕业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "有无实习经历均可，欢迎应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 100,
-      "salary_max": 150,
-      "skills": [
-        "C",
-        "C++",
-        "Java",
-        "英语四级",
-        "软件开发流程及工具"
-      ],
-      "posted_at": "2026-12-09T03:12:20",
-      "first_seen_at": "2026-12-09T21:07:16.011474",
-      "last_seen_at": "2026-12-30T21:04:33.230334"
+      "last_seen_at": "2026-12-31T20:04:20.949176"
     },
     {
       "id": 1201414,
@@ -2567,7 +2391,7 @@
       ],
       "posted_at": "2026-12-09T02:53:12",
       "first_seen_at": "2026-12-09T22:07:03.026392",
-      "last_seen_at": "2026-12-30T21:42:22.635051"
+      "last_seen_at": "2026-12-31T22:06:23.063972"
     },
     {
       "id": 1198888,
@@ -2647,7 +2471,7 @@
       ],
       "posted_at": "2026-12-08T22:54:43.649000",
       "first_seen_at": "2026-12-09T19:07:03.471708",
-      "last_seen_at": "2026-12-30T19:16:41.243905"
+      "last_seen_at": "2026-12-31T19:23:08.141415"
     },
     {
       "id": 1197191,
@@ -2715,7 +2539,7 @@
       ],
       "posted_at": "2026-12-07T23:02:30.339000",
       "first_seen_at": "2026-12-08T19:35:26.780578",
-      "last_seen_at": "2026-12-30T19:27:54.331078"
+      "last_seen_at": "2026-12-31T19:28:14.798178"
     },
     {
       "id": 1197119,
@@ -2782,7 +2606,7 @@
       ],
       "posted_at": "2026-12-07T23:02:30.339000",
       "first_seen_at": "2026-12-08T19:34:59.410371",
-      "last_seen_at": "2026-12-30T19:27:17.954172"
+      "last_seen_at": "2026-12-31T19:27:14.943166"
     },
     {
       "id": 1197015,
@@ -2837,7 +2661,7 @@
       ],
       "posted_at": "2026-12-07T18:07:02.830000",
       "first_seen_at": "2026-12-08T19:29:26.899077",
-      "last_seen_at": "2026-12-30T19:23:50.754961"
+      "last_seen_at": "2026-12-31T19:24:04.868143"
     },
     {
       "id": 1197016,
@@ -2897,7 +2721,7 @@
       ],
       "posted_at": "2026-12-07T04:55:22.563000",
       "first_seen_at": "2026-12-08T19:29:26.899077",
-      "last_seen_at": "2026-12-30T19:23:50.754961"
+      "last_seen_at": "2026-12-31T19:24:04.868143"
     },
     {
       "id": 1194782,
@@ -2962,7 +2786,7 @@
       ],
       "posted_at": "2026-12-07T04:25:53.417000",
       "first_seen_at": "2026-12-07T19:29:55.307644",
-      "last_seen_at": "2026-12-30T19:23:31.835992"
+      "last_seen_at": "2026-12-31T19:24:57.577634"
     },
     {
       "id": 1201777,
@@ -3026,7 +2850,7 @@
       ],
       "posted_at": "2026-12-06T21:55:54.820000",
       "first_seen_at": "2026-12-10T19:14:19.284240",
-      "last_seen_at": "2026-12-30T19:13:40.370890"
+      "last_seen_at": "2026-12-31T19:14:08.655752"
     },
     {
       "id": 1187477,
@@ -3085,125 +2909,7 @@
       ],
       "posted_at": "2026-12-03T01:53:21",
       "first_seen_at": "2026-12-03T17:37:54.246475",
-      "last_seen_at": "2026-12-30T20:32:54.151318"
-    },
-    {
-      "id": 1190961,
-      "title": "2027届-软件开发及集成实习生，密钥及身份认证-上海",
-      "company": "特斯拉",
-      "brand": "特斯拉",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4E1tmE19H3TL1MZOV5dW9Qj.png",
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://app.mokahr.com/campus-recruitment/tesla/41460#/job/5659cacc-1ad9-4dab-a43b-8a458a258af2",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "技术",
-      "subcategory": "电子/硬件开发",
-      "category_l3": "嵌入式软件工程师",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [
-        "工学"
-      ],
-      "graduation_requirement": "2027届-软件开发及集成实习生，密钥及身份认证-上海",
-      "major_requirement": "Pursuing BS/MS in Computer Engineering, CS, EE, or equivalent",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "C/C++",
-        "embedded development",
-        "software fundamentals (design, maintainability, TDD)",
-        "debugging of embedded systems and microprocessor tools",
-        "Chinese and English (speaking and listening)"
-      ],
-      "posted_at": "2026-12-02T05:38:35",
-      "first_seen_at": "2026-12-03T19:08:49.199510",
-      "last_seen_at": "2026-12-30T20:31:06.100171"
-    },
-    {
-      "id": 1189453,
-      "title": "研发实习生（2026）",
-      "company": "汇中股份",
-      "brand": "汇中股份",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/25w0l624rji72lgsDB4zsSmK.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://huizhong.zhiye.com/intern/detail?jobAdId=da46a433-0e77-4d09-a9be-fb93d2f5f81f",
-      "status": "open",
-      "cities": [
-        "天津"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "天津",
-          "city": "天津"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "技术",
-      "subcategory": "电子/硬件开发",
-      "category_l3": "射频工程师",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "机械/制造"
-      ],
-      "majors": [
-        "电子信息类",
-        "通信工程"
-      ],
-      "graduation_requirement": "研发实习生（2026）",
-      "major_requirement": "电子信息、通信工程专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [
-        2026
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "数电模电、电磁场与无线技术的基本理论",
-        "HFSS等天线仿真软件",
-        "网络分析仪等仪器的使用",
-        "射频电路原理及设计"
-      ],
-      "posted_at": "2026-12-02T02:25:49",
-      "first_seen_at": "2026-12-03T18:14:53.667800",
-      "last_seen_at": "2026-12-30T21:34:45.265923"
+      "last_seen_at": "2026-12-31T20:48:31.471158"
     }
   ]
 }
